@@ -1,0 +1,757 @@
+{
+  "meta": {
+    "brandName": "Adawati",
+    "brandTagline": "Alat browser gratis tanpa registrasi",
+    "homeTitle": "Adawati — Alat Web Gratis Tanpa Registrasi",
+    "homeDescription": "Utilitas browser gratis tanpa daftar: email sementara, pembuat kode QR, kompresor gambar, pembuat kata sandi, penghitung kata, dan konverter satuan.",
+    "ogSiteName": "Adawati",
+    "skipToContent": "Langsung ke konten utama",
+    "notFoundTitle": "Halaman tidak ditemukan",
+    "notFoundDesc": "Halaman yang Anda cari tidak ditemukan atau telah dipindahkan. Kembali ke beranda untuk melihat semua alat.",
+    "notFoundBack": "Kembali ke beranda"
+  },
+  "nav": {
+    "home": "Beranda",
+    "tools": "Alat",
+    "guides": "Panduan",
+    "about": "Tentang",
+    "contact": "Kontak",
+    "searchPlaceholder": "Cari alat...",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu",
+    "languageLabel": "Ganti bahasa",
+    "themeLight": "Ubah ke mode terang",
+    "themeDark": "Ubah ke mode gelap",
+    "mainNavLabel": "Navigasi utama"
+  },
+  "hero": {
+    "title": "Alat harian cepat langsung di browser Anda",
+    "subtitle": "Utilitas gratis yang dirancang untuk ponsel dan desktop. Tanpa akun, tanpa langganan, dan pemrosesan lokal di perangkat Anda.",
+    "searchPlaceholder": "Cari alat: email, QR, gambar...",
+    "clearSearch": "Hapus",
+    "noResultsTitle": "Alat tidak ditemukan",
+    "noResultsDesc": "Coba kata kunci lain atau pilih kategori berbeda untuk melihat alat yang tersedia.",
+    "popularLabel": "Paling populer",
+    "browseAll": "Lihat semua alat"
+  },
+  "categories": {
+    "all": "Semua",
+    "privacy": "Privasi & Keamanan",
+    "media": "Gambar & Media",
+    "text": "Teks & Penulisan",
+    "utilities": "Utilitas Cepat"
+  },
+  "home": {
+    "toolsSectionTitle": "Koleksi Alat Gratis",
+    "toolsSectionSubtitle": "Pilih alat yang Anda butuhkan dan langsung gunakan dengan tampilan bersih.",
+    "openTool": "Buka alat",
+    "whyTitle": "Mengapa memilih Adawati?",
+    "whySubtitle": "Dirancang untuk kecepatan di ponsel, akurasi tinggi, dan menjaga privasi data Anda.",
+    "whyItems": [
+      {
+        "title": "Privasi lokal di browser",
+        "description": "Kompresi gambar, pembuatan kata sandi, hitung kata, dan konversi berjalan langsung di perangkat Anda tanpa mengunggah file."
+      },
+      {
+        "title": "Tanpa pendaftaran",
+        "description": "Tidak perlu memasukkan email atau membuat akun. Buka alat apa pun dan dapatkan hasilnya seketika."
+      },
+      {
+        "title": "Nyaman di layar ponsel",
+        "description": "Tombol sentuh minimal 44px, kontras jelas di mode terang maupun gelap, dan tata letak responsif."
+      },
+      {
+        "title": "Mendukung enam bahasa",
+        "description": "Tersedia lengkap dalam bahasa Arab (RTL), Inggris, Prancis, Spanyol, Turki, dan Indonesia."
+      }
+    ],
+    "privacyTitle": "Privasi & keamanan bawaan",
+    "privacySubtitle": "Setiap alat meminimalkan pengiriman data keluar dan menjaga pemrosesan di perangkat Anda.",
+    "privacyItems": [
+      {
+        "title": "Berjalan lokal di browser",
+        "description": "Kompresi gambar, pembuatan QR, kata sandi, penghitung kata, dan konverter satuan diproses di perangkat Anda tanpa mengunggah file."
+      },
+      {
+        "title": "Acak kriptografis Web Crypto",
+        "description": "Kata sandi dibuat langsung menggunakan Web Crypto API standar browser sehingga rahasia Anda tidak pernah melewati jaringan."
+      },
+      {
+        "title": "Perlindungan kotak masuk sementara",
+        "description": "Email Sementara memisahkan alamat pribadi Anda dari pendaftaran sekali pakai dengan pergantian alamat kapan saja."
+      },
+      {
+        "title": "Kontrol preferensi transparan",
+        "description": "Pilihan bahasa, tema, dan persetujuan cookie disimpan secara lokal dengan kendali penuh atas opsi analitik maupun iklan."
+      }
+    ],
+    "faqTitle": "Pertanyaan yang sering diajukan",
+    "faqSubtitle": "Jawaban singkat mengenai privasi, pemrosesan di browser, dan akses gratis.",
+    "faqItems": [
+      {
+        "q": "Apakah semua alat Adawati gratis dan tanpa pendaftaran?",
+        "a": "Ya. Keenam alat dapat digunakan langsung secara gratis tanpa membuat akun atau berlangganan."
+      },
+      {
+        "q": "Apakah gambar atau teks saya diunggah ke server?",
+        "a": "Tidak. Kompresor gambar, pembuat QR, pembuat kata sandi, penghitung kata, dan konverter satuan berjalan sepenuhnya di browser Anda."
+      },
+      {
+        "q": "Bagaimana cara kerja Email Sementara?",
+        "a": "Alat ini terhubung melalui Mail.tm untuk menyediakan kotak masuk sementara dan memeriksa pesan baru secara otomatis setiap 10 detik."
+      },
+      {
+        "q": "Apakah tampilannya nyaman di iPhone dan mendukung mode gelap?",
+        "a": "Ya. Tersedia tombol sentuh minimal 44px, tema terang dan gelap, serta enam bahasa termasuk Arab RTL."
+      }
+    ],
+    "resultsCountLabel": "alat tersedia"
+  },
+  "ads": {
+    "label": "Iklan",
+    "placeholderTitle": "Slot Iklan Tersedia",
+    "placeholderDesc": "Tinggi area dicadangkan agar tata letak tidak bergeser saat dimuat."
+  },
+  "toolCommon": {
+    "guideTitle": "Panduan Lengkap & Cara Pakai",
+    "faqTitle": "Pertanyaan Umum",
+    "relatedTitle": "Alat Terkait",
+    "copy": "Salin",
+    "copied": "Tersalin",
+    "download": "Unduh",
+    "reset": "Atur ulang",
+    "clear": "Bersihkan",
+    "backToTools": "Semua alat",
+    "loadingTool": "Memuat alat...",
+    "privacyNote": "Gratis di browser Anda tanpa registrasi.",
+    "errorGeneric": "Terjadi kesalahan. Silakan coba lagi.",
+    "retry": "Coba lagi",
+    "breadcrumbHome": "Beranda",
+    "breadcrumbLabel": "Jejak navigasi",
+    "educationalGuidesTitle": "Panduan mendalam untuk alat ini",
+    "readGuide": "Baca panduan",
+    "minutesRead": "mnt baca"
+  },
+  "guidesPage": {
+    "seoTitle": "Panduan Utilitas Browser & Privasi | Adawati",
+    "seoDescription": "Panduan praktis tentang privasi email sementara, kualitas cetak QR, kompresi gambar lokal, entropi kata sandi, penghitungan kata, dan presisi satuan.",
+    "title": "Panduan Edukatif & Tutorial",
+    "subtitle": "Artikel praktis yang menjelaskan standar teknis, privasi lokal di browser, dan alur kerja di balik setiap utilitas Adawati.",
+    "filterAll": "Semua panduan",
+    "minutesRead": "mnt baca",
+    "readArticle": "Baca artikel",
+    "keyTakeawaysTitle": "Poin penting",
+    "tocTitle": "Dalam panduan ini",
+    "tryToolTitle": "Siap mencoba langsung?",
+    "tryToolButton": "Buka alat interaktif",
+    "relatedGuidesTitle": "Panduan terkait",
+    "relatedToolsTitle": "Alat yang disarankan",
+    "faqTitle": "Pertanyaan umum",
+    "publishedLabel": "Diterbitkan",
+    "updatedLabel": "Diperbarui",
+    "backToGuides": "Semua panduan",
+    "notFoundTitle": "Panduan tidak ditemukan",
+    "notFoundDesc": "Artikel edukatif ini tidak tersedia dalam bahasa yang dipilih atau telah dipindahkan."
+  },
+  "tools": {
+    "temp-mail": {
+      "name": "Email Sementara",
+      "shortDesc": "Buat kotak masuk sekali pakai dalam hitungan detik untuk menerima kode verifikasi dan menghindari spam.",
+      "seoTitle": "Email Sementara Gratis & Instan | Adawati",
+      "seoDescription": "Dapatkan alamat email sementara aktif tanpa daftar. Otomatis diperbarui setiap 10 detik untuk menerima email verifikasi.",
+      "guide": [
+        {
+          "heading": "Apa itu email sementara dan kapan sebaiknya digunakan?",
+          "body": "Email sementara adalah kotak masuk sekali pakai yang dibuat khusus untuk pendaftaran cepat di situs web, mengunduh materi gratis, mencoba versi uji coba layanan online, atau menguji formulir aplikasi tanpa mengekspos email pribadi maupun kantor Anda. Banyak layanan online meminta verifikasi email terlebih dahulu sebelum memberi akses pratinjau, lalu menambahkan alamat tersebut ke daftar promosi berulang. Dengan alat Email Sementara Adawati, Anda langsung mendapatkan alamat email aktif tanpa membuat kata sandi atau mengisi nomor telepon."
+        },
+        {
+          "heading": "Cara kerja dan pembaruan otomatis setiap 10 detik",
+          "body": "Begitu halaman dibuka, alat ini terhubung ke API Mail.tm untuk memilih domain aktif, membuat kotak surat acak baru, dan mengambil token akses sesi yang aman. Tekan Salin Alamat untuk menempelkannya di formulir pendaftaran mana pun. Browser akan memeriksa pesan masuk secara otomatis setiap 10 detik sambil menjaga batas 8 permintaan per detik agar layanan tetap stabil. Anda juga dapat menyegarkan kotak masuk secara manual kapan saja, beralih antara tampilan HTML atau teks biasa, dan membuat alamat baru sekali klik."
+        },
+        {
+          "heading": "Tips keamanan dan privasi penting",
+          "body": "Gunakan alamat sementara hanya untuk pendaftaran uji coba, unduhan sekali pakai, dan verifikasi ringan. Jangan pernah menggunakan email sekali pakai untuk akun bank, portal pemerintah, atau akun penting yang membutuhkan pemulihan kata sandi di masa depan."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Berapa lama alamat email sementara ini aktif?",
+          "a": "Alamat tetap aktif selama sesi Anda berjalan untuk menerima pesan verifikasi jangka pendek."
+        },
+        {
+          "q": "Apakah saya perlu mendaftar untuk membaca pesan masuk?",
+          "a": "Tidak. Akun dan token sesi dibuat secara otomatis saat halaman dibuka."
+        },
+        {
+          "q": "Mengapa email verifikasi belum muncul langsung?",
+          "a": "Server pengirim terkadang membutuhkan 10 hingga 30 detik. Kotak masuk menyegarkan otomatis tiap 10 detik atau klik Segarkan."
+        },
+        {
+          "q": "Bisakah saya mengirim email dari alamat ini?",
+          "a": "Tidak, alat ini hanya menerima email masuk demi keamanan dan mencegah penyalahgunaan."
+        }
+      ],
+      "ui": {
+        "addressLabel": "Alamat email sementara Anda",
+        "copyAddress": "Salin alamat",
+        "newAddress": "Alamat baru",
+        "refreshNow": "Segarkan",
+        "autoRefreshNote": "Otomatis perbarui tiap 10 dtk",
+        "nextRefreshIn": "Cek berikutnya",
+        "seconds": "dtk",
+        "creatingAccount": "Membuat kotak masuk sementara...",
+        "inboxTitle": "Kotak Masuk",
+        "inboxEmptyTitle": "Kotak masuk masih kosong",
+        "inboxEmptyDesc": "Salin alamat di atas dan gunakan di mana saja; pesan masuk akan tampil otomatis di sini.",
+        "fromLabel": "Dari",
+        "subjectLabel": "Subjek",
+        "receivedLabel": "Diterima",
+        "noSubject": "(Tanpa subjek)",
+        "selectMessagePrompt": "Pilih pesan dari daftar untuk membaca isinya.",
+        "backToInbox": "Kembali ke daftar",
+        "deleteAccountNotice": "Tips privasi: jangan gunakan email sementara untuk perbankan atau akun penting.",
+        "rateLimitError": "Batas permintaan sementara tercapai (8 req/detik). Tunggu beberapa detik lalu coba lagi.",
+        "networkError": "Gagal menghubungi layanan email sementara. Periksa koneksi internet Anda.",
+        "poweredBy": "Didukung oleh Mail.tm",
+        "domainLabel": "Domain aktif",
+        "loadingMessage": "Memuat isi pesan...",
+        "htmlViewLabel": "Tampilan HTML",
+        "textViewLabel": "Teks biasa",
+        "attachmentsLabel": "Lampiran"
+      }
+    },
+    "qr-generator": {
+      "name": "Pembuat Kode QR",
+      "shortDesc": "Ubah tautan, teks, atau info Wi-Fi menjadi kode QR resolusi tinggi dengan unduhan PNG instan.",
+      "seoTitle": "Pembuat Kode QR Gratis dengan Unduhan PNG | Adawati",
+      "seoDescription": "Buat kode QR kustom untuk tautan, teks, dan Wi-Fi langsung di browser dengan warna fleksibel serta unduhan PNG dan SVG instan.",
+      "guide": [
+        {
+          "heading": "Buat kode QR siap cetak dalam hitungan detik",
+          "body": "Kode QR menghubungkan brosur, kartu nama, kemasan produk, dan menu restoran langsung ke tautan digital tanpa memaksa siapa pun mengetik URL panjang. Cukup masukkan tautan, teks, atau informasi kontak di Pembuat Kode QR Adawati dan pratinjau yang siap dipindai langsung muncul secara real-time. Tersedia juga preset cepat untuk mengisi format tautan situs web, kredensial jaringan Wi-Fi, atau tautan email dalam satu ketukan."
+        },
+        {
+          "heading": "Atur ukuran, kontras warna, dan koreksi kesalahan",
+          "body": "Pilih resolusi ekspor mulai 256px untuk kebutuhan web ringan hingga 1024px untuk cetakan tajam pada poster maupun kartu. Anda dapat menyesuaikan warna kode dan warna latar sesuai identitas visual sambil tetap menjaga kontras tinggi agar kamera ponsel cepat mengenali pola bahkan di pencahayaan redup. Mengatur tingkat koreksi kesalahan (L 7%, M 15%, Q 25%, H 30%) menjaga kode tetap terbaca meski label tercetak sedikit tergores."
+        },
+        {
+          "heading": "Pembuatan lokal tanpa pelacakan dan tidak kedaluwarsa",
+          "body": "Seluruh data dikodekan langsung di dalam browser Anda sesuai standar QR tanpa tautan pengalihan pelacak pihak ketiga, sehingga kode Anda aktif selamanya dan bebas diunduh dalam format PNG atau SVG vektor."
+        },
+        {
+          "heading": "Contoh penerapan praktis untuk bisnis dan kebutuhan harian",
+          "body": "Sangat praktis untuk menaruh akses Wi-Fi tamu di meja kafe, membagikan portofolio di kartu nama, mencetak tautan formulir pendaftaran acara, atau mengarahkan pelanggan langsung ke alamat email dukungan Anda dengan satu pemindaian kamera ponsel."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Apakah kode QR di sini memiliki masa berlaku?",
+          "a": "Tidak. Data disematkan langsung ke pola QR tanpa server perantara sehingga aktif selamanya."
+        },
+        {
+          "q": "Tingkat koreksi kesalahan mana yang terbaik?",
+          "a": "Medium (15%) cocok untuk layar dan kertas biasa, sedangkan High (30%) ideal untuk poster luar ruang."
+        },
+        {
+          "q": "Bisakah saya mengubah warna kode QR?",
+          "a": "Ya, pastikan warna kode jauh lebih gelap daripada warna latar belakang."
+        },
+        {
+          "q": "Pilih unduh PNG atau SVG?",
+          "a": "PNG praktis untuk berbagi cepat dan dokumen; SVG terbaik untuk desain grafis dan cetak ukuran besar."
+        }
+      ],
+      "ui": {
+        "inputLabel": "Teks atau URL",
+        "inputPlaceholder": "https://contoh.com atau teks apa saja...",
+        "sizeLabel": "Resolusi (px)",
+        "errorCorrectionLabel": "Koreksi kesalahan",
+        "ecLow": "Rendah (7%)",
+        "ecMedium": "Sedang (15%)",
+        "ecQuartile": "Kuartil (25%)",
+        "ecHigh": "Tinggi (30%)",
+        "fgColorLabel": "Warna kode",
+        "bgColorLabel": "Warna latar",
+        "marginLabel": "Margin tepi",
+        "previewLabel": "Pratinjau langsung",
+        "downloadPng": "Unduh PNG",
+        "downloadSvg": "Unduh SVG",
+        "emptyWarning": "Masukkan teks atau URL untuk membuat QR.",
+        "presetUrl": "Tautan web",
+        "presetWifi": "Wi-Fi",
+        "presetEmail": "Email",
+        "capacityError": "Teks melebihi kapasitas kode QR",
+        "encodeError": "Tidak dapat menyandikan kode QR"
+      }
+    },
+    "image-compressor": {
+      "name": "Kompresor Gambar",
+      "shortDesc": "Perkecil ukuran JPG, PNG, dan WebP langsung di browser sambil melihat persentase penghematan.",
+      "seoTitle": "Kompresor Gambar Online Lokal & Gratis | Adawati",
+      "seoDescription": "Kompres gambar JPG, PNG, dan WebP langsung di browser tanpa mengunggah file ke server; lihat penghematan byte lalu unduh cepat.",
+      "guide": [
+        {
+          "heading": "Mengapa mengompres gambar secara lokal di dalam browser?",
+          "body": "Banyak layanan kompresi online meminta Anda mengunggah foto pribadi, faktur, atau desain klien ke server jarak jauh hanya untuk mengecilkan ukuran file. Kompresor Gambar Adawati memproses setiap piksel langsung di ponsel atau laptop Anda memakai mesin HTML5 Canvas bawaan browser, sehingga file Anda tidak pernah keluar dari perangkat, lebih hemat kuota internet, dan jauh lebih cepat serta privat."
+        },
+        {
+          "heading": "Atur kualitas, lebar maksimal, dan pantau persentase hemat",
+          "body": "Seret atau pilih gambar dari perangkat Anda untuk langsung melihat perbandingan ukuran asli, ukuran setelah dikompres, dan persentase penghematan secara real-time. Geser kontrol kualitas antara 10% hingga 100%: angka sekitar 75% sampai 85% umumnya memangkas bobot file lebih dari separuh tanpa perbedaan visual yang kentara. Anda juga bisa membatasi lebar maksimal hingga 1200px atau 1600px agar foto kamera beresolusi besar optimal untuk blog dan toko online."
+        },
+        {
+          "heading": "Ekspor modern ke WebP, JPEG, atau PNG tanpa watermark",
+          "body": "Ubah ke format WebP yang direkomendasikan mesin pencari agar situs web lebih cepat dimuat, atau tetap gunakan format JPEG dan PNG demi kompatibilitas perangkat lunak lama. Unduh hasilnya dalam satu sentuhan tanpa batas harian."
+        },
+        {
+          "heading": "Optimal untuk toko online, blog, dan pengiriman seluler",
+          "body": "Memperkecil ukuran gambar sebelum diunggah ke marketplace, lampiran lamaran kerja, atau artikel blog membuat halaman terbuka jauh lebih cepat di jaringan seluler serta menghemat ruang penyimpanan awan."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Apakah gambar saya diunggah ke server?",
+          "a": "Tidak pernah. Semua proses berjalan di memori browser Anda sendiri."
+        },
+        {
+          "q": "Format gambar apa saja yang didukung?",
+          "a": "Mendukung input JPG, PNG, dan WebP serta ekspor ke WebP, JPEG, atau PNG."
+        },
+        {
+          "q": "Mengapa ukuran PNG kadang tidak berkurang banyak?",
+          "a": "PNG bersifat lossless; untuk foto, pilih output WebP atau JPEG agar penghematan maksimal."
+        },
+        {
+          "q": "Apakah ada batas jumlah gambar?",
+          "a": "Tidak ada batas harian dan tanpa watermark."
+        }
+      ],
+      "ui": {
+        "dropzoneTitle": "Seret gambar ke sini atau klik untuk memilih",
+        "dropzoneSubtitle": "Diproses 100% lokal di browser Anda",
+        "selectFileButton": "Pilih gambar",
+        "supportedFormats": "Mendukung JPG, PNG, WebP",
+        "qualityLabel": "Kualitas",
+        "maxWidthLabel": "Lebar maks (px)",
+        "outputFormatLabel": "Format hasil",
+        "formatAuto": "Otomatis (WebP/JPEG)",
+        "formatJpeg": "JPEG",
+        "formatWebp": "WebP",
+        "formatPng": "PNG",
+        "originalLabel": "Ukuran asli",
+        "compressedLabel": "Setelah kompres",
+        "savedLabel": "Hemat",
+        "dimensionsLabel": "Dimensi",
+        "compressing": "Mengompres gambar...",
+        "downloadCompressed": "Unduh gambar",
+        "compressAnother": "Kompres gambar lain",
+        "invalidFileError": "Pilih file gambar yang valid (JPG, PNG, atau WebP).",
+        "noSavingsNote": "Gambar sudah sangat optimal; coba turunkan kualitas atau pilih WebP.",
+        "privacyBadge": "100% lokal — tanpa unggah"
+      }
+    },
+    "password-generator": {
+      "name": "Pembuat Kata Sandi",
+      "shortDesc": "Buat kata sandi acak yang kuat secara lokal dengan analisis kekuatan dan entropi instan.",
+      "seoTitle": "Pembuat Kata Sandi Kuat & Acak Gratis | Adawati",
+      "seoDescription": "Buat kata sandi acak yang kuat dan sulit ditebak langsung di browser memakai Web Crypto API dengan analisis entropi instan.",
+      "guide": [
+        {
+          "heading": "Mengapa keacakan kriptografis penting untuk keamanan akun",
+          "body": "Memakai kata sandi yang sama di banyak situs atau sekadar menambahkan angka tanggal lahir membuat seluruh akun Anda rentan ketika satu layanan mengalami kebocoran data. Menggunakan kata sandi unik dan acak untuk setiap akun adalah pertahanan paling efektif. Pembuat Kata Sandi Adawati memanfaatkan Web Crypto API bawaan browser (crypto.getRandomValues) alih-alih pengacakan matematika biasa, menghasilkan kombinasi karakter yang benar-benar sulit ditebak."
+        },
+        {
+          "heading": "Panjang ideal, entropi, dan opsi pengecualian karakter mirip",
+          "body": "Pakar keamanan siber menekankan bahwa panjang sandi adalah faktor utama ketahanan: gunakan minimal 14 hingga 16 karakter untuk akun email, perbankan, dan penyimpanan awan. Menggabungkan huruf besar, huruf kecil, angka, dan simbol khusus memperluas ruang kombinasi secara eksponensial yang diukur langsung dalam satuan bit entropi. Bila sandi perlu diketik manual pada perangkat lain, aktifkan opsi pengecualian karakter mirip seperti 0, O, l, I, dan 1."
+        },
+        {
+          "heading": "Pembuatan privat tanpa penyimpanan eksternal",
+          "body": "Setiap kata sandi dibuat hanya di memori tab browser Anda dan lenyap segera setelah halaman ditutup atau dimuat ulang. Salin ke pengelola kata sandi tepercaya dengan satu klik dan aktifkan autentikasi dua faktor."
+        },
+        {
+          "heading": "Kebiasaan aman untuk menjaga akun penting Anda",
+          "body": "Hindari penggunaan kata kamus, tanggal lahir, atau pengulangan sandi lama. Buat kombinasi berbeda untuk tiap layanan dan pantau riwayat sementara sesi Anda bila perlu membandingkan beberapa opsi sebelum menyimpannya."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Apakah kata sandi saya disimpan di server?",
+          "a": "Tidak. Pembuatan berjalan offline di browser dan tidak pernah dikirim ke mana pun."
+        },
+        {
+          "q": "Berapa panjang kata sandi yang disarankan?",
+          "a": "Minimal 14 hingga 20 karakter dengan variasi huruf, angka, dan simbol."
+        },
+        {
+          "q": "Apa fungsi Kecualikan Karakter Mirip?",
+          "a": "Menghapus karakter yang bentuknya mirip seperti 0 dan O atau 1 dan l."
+        },
+        {
+          "q": "Bagaimana kekuatan kata sandi diukur?",
+          "a": "Berdasarkan entropi dalam satuan bit dari panjang dan jumlah variasi karakter aktif."
+        }
+      ],
+      "ui": {
+        "generatedLabel": "Kata sandi hasil",
+        "generateButton": "Buat baru",
+        "lengthLabel": "Panjang",
+        "uppercaseLabel": "Huruf besar (A-Z)",
+        "lowercaseLabel": "Huruf kecil (a-z)",
+        "numbersLabel": "Angka (0-9)",
+        "symbolsLabel": "Simbol (!@#$%)",
+        "excludeAmbiguousLabel": "Kecualikan karakter mirip (0, O, l, 1)",
+        "strengthLabel": "Kekuatan",
+        "strengthWeak": "Lemah",
+        "strengthFair": "Cukup",
+        "strengthGood": "Kuat",
+        "strengthStrong": "Sangat kuat",
+        "entropyLabel": "Entropi",
+        "bitsUnit": "bit",
+        "noCharsetWarning": "Pilih minimal satu jenis karakter.",
+        "recentHistoryTitle": "Riwayat sesi"
+      }
+    },
+    "word-counter": {
+      "name": "Penghitung Kata & Karakter",
+      "shortDesc": "Hitung jumlah kata, karakter, kalimat, paragraf, dan estimasi waktu baca secara langsung.",
+      "seoTitle": "Penghitung Kata dan Karakter Gratis & Instan | Adawati",
+      "seoDescription": "Hitung jumlah kata, karakter dengan atau tanpa spasi, kalimat, paragraf, kata berulang, serta waktu baca seketika di browser.",
+      "guide": [
+        {
+          "heading": "Metrik teks akurat bagi penulis, mahasiswa, dan praktisi SEO",
+          "body": "Saat menulis judul serta deskripsi meta SEO yang memiliki batas karakter ketat, menyusun makalah akademik dengan target jumlah kata tertentu, atau menyiapkan naskah presentasi, statistik teks instan membantu Anda bekerja lebih cepat. Penghitung Kata Adawati menangani teks bahasa Indonesia, Arab, Inggris, serta huruf beraksen dengan presisi tinggi tanpa terpengaruh spasi ganda."
+        },
+        {
+          "heading": "Estimasi waktu baca, waktu bicara, dan kata tersering",
+          "body": "Setiap ketikan atau teks yang ditempel langsung memperbarui kartu angka tabular untuk total kata, karakter termasuk spasi, karakter tanpa spasi, kalimat, paragraf, dan baris. Tersedia pula perkiraan waktu baca hening (berdasarkan 200 kata per menit) dan waktu bicara lisan (130 kata per menit) bagi pembicara maupun pembuat konten, disertai ringkasan kata yang paling sering muncul agar variasi kosakata tetap terjaga."
+        },
+        {
+          "heading": "Privasi penuh untuk setiap draf di perangkat Anda",
+          "body": "Semua teks dianalisis langsung di dalam tab browser Anda tanpa dikirim, dicatat, ataupun disimpan ke server luar mana pun, dan dapat disalin atau dibersihkan dengan satu ketukan."
+        },
+        {
+          "heading": "Membantu penulisan konten digital, akademik, dan terjemahan",
+          "body": "Memantau jumlah paragraf, baris, dan karakter tanpa spasi mempermudah penyusunan artikel agar nyaman dibaca di layar ponsel sekaligus memastikan teks iklan atau ringkasan proyek tetap sesuai batasan karakter yang ditetapkan."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Apakah akurat untuk teks Arab dan huruf beraksen?",
+          "a": "Ya, menggunakan pemisahan berbasis Unicode untuk berbagai sistem penulisan."
+        },
+        {
+          "q": "Apakah teks yang saya tempel disimpan?",
+          "a": "Tidak, seluruh proses berlangsung lokal di tab browser Anda."
+        },
+        {
+          "q": "Bagaimana waktu baca dihitung?",
+          "a": "Menggunakan rata-rata 200 kata per menit untuk membaca dan 130 kata per menit untuk berbicara."
+        },
+        {
+          "q": "Cocok untuk mengecek batas karakter SEO dan media sosial?",
+          "a": "Ya, pantau jumlah karakter dengan spasi agar judul dan meta deskripsi tetap ideal."
+        }
+      ],
+      "ui": {
+        "inputLabel": "Ketik atau tempel teks Anda",
+        "inputPlaceholder": "Mulai mengetik atau tempel teks di sini...",
+        "pasteSample": "Masukkan teks contoh",
+        "sampleText": "Alat web cepat yang berjalan di dalam browser membantu menyelesaikan tugas harian tanpa pendaftaran dan menjaga privasi dengan menyimpan data tetap di perangkat Anda.",
+        "wordsLabel": "Kata",
+        "charactersLabel": "Karakter (dengan spasi)",
+        "charsNoSpacesLabel": "Karakter (tanpa spasi)",
+        "sentencesLabel": "Kalimat",
+        "paragraphsLabel": "Paragraf",
+        "linesLabel": "Baris",
+        "readingTimeLabel": "Waktu baca",
+        "speakingTimeLabel": "Waktu bicara",
+        "minutesUnit": "mnt",
+        "secondsUnit": "dtk",
+        "topKeywordsTitle": "Kata paling sering muncul",
+        "occurrencesLabel": "kali"
+      }
+    },
+    "unit-converter": {
+      "name": "Konverter Satuan",
+      "shortDesc": "Konversi panjang, berat, suhu, volume, data digital, kecepatan, luas, dan waktu secara akurat.",
+      "seoTitle": "Konverter Satuan Lengkap & Cepat | Adawati",
+      "seoDescription": "Konversi kilometer ke mil, kilogram ke pon, Celsius ke Fahrenheit, GB ke MB, luas, serta volume secara instan dan akurat.",
+      "guide": [
+        {
+          "heading": "Konversi instan satuan metrik, imperial, dan kapasitas digital",
+          "body": "Pelajar, insinyur, juru masak, pengembang, dan pelancong sering perlu mengonversi satuan ukuran antar sistem yang berbeda—mulai dari mengubah jarak mil ke kilometer saat bepergian, mengonversi suhu oven dari Fahrenheit ke Celsius, hingga membandingkan kapasitas data antara megabyte, gigabyte, dan terabyte. Konverter Satuan Adawati menyatukan delapan kategori pengukuran penting dalam satu antarmuka bersih yang nyaman dipakai di ponsel maupun desktop."
+        },
+        {
+          "heading": "Tukar arah satuan dengan satu sentuhan dan salin cepat",
+          "body": "Pilih kategori di bagian atas alat (Panjang, Berat, Suhu, Volume, Data, Kecepatan, Luas, atau Waktu), ketik angka yang ingin dihitung, lalu tentukan satuan asal dan satuan tujuan. Hasil konversi tampil langsung secara real-time dengan perataan angka tabular, dan Anda dapat menekan tombol tukar untuk membalik kedua satuan seketika atau menyalin hasilnya."
+        },
+        {
+          "heading": "Konstanta standar internasional SI langsung di browser",
+          "body": "Semua perhitungan memakai faktor konversi standar internasional (SI) serta selisih skala suhu yang tepat, mendukung angka desimal maupun suhu negatif secara lokal di browser Anda bahkan saat koneksi internet melemah."
+        },
+        {
+          "heading": "Praktis untuk pekerjaan, dapur, dan perjalanan lintas negara",
+          "body": "Baik saat menimbang paket antara kilogram dan pon, mengecek luas tanah dalam meter persegi dan hektare, atau menghitung kecepatan knot ke kilometer per jam, hasilnya selalu rapi dan siap disalin sekali sentuh."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Kategori satuan apa saja yang tersedia?",
+          "a": "Tersedia 8 kategori: Panjang, Berat, Suhu, Volume, Data, Kecepatan, Luas, dan Waktu."
+        },
+        {
+          "q": "Apakah konverter suhu mendukung angka negatif?",
+          "a": "Ya, mendukung nilai negatif dan desimal antara Celsius, Fahrenheit, dan Kelvin."
+        },
+        {
+          "q": "Apakah konversi data memakai basis 1024?",
+          "a": "Ya, Byte, KB, MB, GB, dan TB menggunakan kelipatan biner 1024."
+        },
+        {
+          "q": "Bagaimana cara menukar satuan asal dan tujuan?",
+          "a": "Tekan tombol tukar di antara kedua pilihan satuan."
+        }
+      ],
+      "ui": {
+        "categoryLabel": "Kategori",
+        "valueLabel": "Nilai",
+        "fromLabel": "Dari",
+        "toLabel": "Ke",
+        "swapLabel": "Tukar satuan",
+        "resultLabel": "Hasil konversi",
+        "formulaLabel": "Skala referensi",
+        "invalidNumber": "Masukkan angka yang valid.",
+        "categories": {
+          "length": "Panjang",
+          "weight": "Berat",
+          "temperature": "Suhu",
+          "volume": "Volume",
+          "data": "Data",
+          "speed": "Kecepatan",
+          "area": "Luas",
+          "time": "Waktu"
+        },
+        "units": {
+          "m": "Meter (m)",
+          "km": "Kilometer (km)",
+          "cm": "Sentimeter (cm)",
+          "mm": "Milimeter (mm)",
+          "mi": "Mil (mi)",
+          "yd": "Yard (yd)",
+          "ft": "Kaki (ft)",
+          "in": "Inci (in)",
+          "kg": "Kilogram (kg)",
+          "g": "Gram (g)",
+          "mg": "Miligram (mg)",
+          "lb": "Pon (lb)",
+          "oz": "Ons (oz)",
+          "t": "Ton Metrik (t)",
+          "c": "Celsius (°C)",
+          "f": "Fahrenheit (°F)",
+          "k": "Kelvin (K)",
+          "l": "Liter (L)",
+          "ml": "Mililiter (mL)",
+          "gal": "Galon AS (gal)",
+          "cup": "Cangkir (cup)",
+          "m3": "Meter kubik (m³)",
+          "b": "Byte (B)",
+          "kb": "Kilobyte (KB)",
+          "mb": "Megabyte (MB)",
+          "gb": "Gigabyte (GB)",
+          "tb": "Terabyte (TB)",
+          "mps": "Meter/dtk (m/s)",
+          "kph": "Km/jam (km/h)",
+          "mph": "Mil/jam (mph)",
+          "knot": "Knot (kn)",
+          "sqm": "Meter persegi (m²)",
+          "sqkm": "Km persegi (km²)",
+          "sqft": "Kaki persegi (ft²)",
+          "ha": "Hektare (ha)",
+          "acre": "Acre (ac)",
+          "s": "Detik (s)",
+          "min": "Menit (min)",
+          "h": "Jam (h)",
+          "d": "Hari (d)",
+          "wk": "Minggu (wk)"
+        }
+      }
+    }
+  },
+  "legal": {
+    "about": {
+      "title": "Tentang Adawati",
+      "seoTitle": "Tentang Kami — Utilitas Web Gratis Adawati",
+      "seoDescription": "Kenali misi Adawati, arsitektur browser privat, panduan edukatif asli, dan dukungan enam bahasa tanpa pendaftaran.",
+      "lastUpdated": "Diperbarui: Desember 2026",
+      "intro": "Adawati adalah platform utilitas web gratis dan independen yang dirancang untuk memudahkan tugas digital harian dengan cepat, tanpa wajib membuat akun, langganan berbayar, atau mengunduh perangkat lunak berat.",
+      "sections": [
+        {
+          "heading": "Misi kami dan enam alat gratis",
+          "body": "Baik saat Anda membutuhkan Email Sementara untuk melindungi kotak masuk asli, membuat kode QR untuk tautan dan Wi-Fi, mengompres gambar secara lokal, membuat kata sandi berentropi tinggi, menghitung kata serta estimasi waktu baca, maupun mengonversi satuan ilmiah dan digital, Adawati menghadirkan enam alat terfokus dalam ruang kerja yang rapi dan siap pakai."
+        },
+        {
+          "heading": "Rekayasa mengutamakan privasi di dalam browser",
+          "body": "Tugas sederhana seperti mengecilkan foto pribadi, membuat kata sandi, atau mengecek panjang naskah seharusnya tidak memaksa Anda mengunggah file ke server jarak jauh. Kompresor Gambar, Pembuat Kode QR, Pembuat Kata Sandi, Penghitung Kata, dan Konverter Satuan berjalan penuh di browser Anda memakai HTML5 Canvas, Web Crypto, dan JavaScript lokal, sementara permintaan server dibatasi hanya pada titik akhir yang diperlukan secara teknis (/api/mailtm dan /api/contact)."
+        },
+        {
+          "heading": "Panduan praktis asli dan transparansi teknis",
+          "body": "Mendampingi setiap alat interaktif, Adawati menerbitkan panduan asli yang menjelaskan konsep teknis di balik layar—mulai dari koreksi kesalahan QR Reed-Solomon dan entropi kata sandi hingga perbedaan satuan desimal vs. biner serta kebersihan pelacakan email—agar pengguna memahami pengaturan terbaik."
+        },
+        {
+          "heading": "Akses multibahasa dan dukungan langsung",
+          "body": "Dirancang mobile-first dengan tombol sentuh 44px+, mode terang dan gelap, serta dukungan asli enam bahasa termasuk Arab kanan-ke-kiri (ar), Inggris (en), Prancis (fr), Spanyol (es), Turki (tr), dan Indonesia (id), Adawati siap menerima pertanyaan dan masukan melalui halaman Kontak atau langsung ke adawati.contact@gmail.com."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Kebijakan Privasi",
+      "seoTitle": "Kebijakan Privasi | Adawati",
+      "seoDescription": "Penjelasan pemrosesan lokal di browser, proxy /api/mailtm, pengiriman /api/contact, localStorage, dan persetujuan iklan.",
+      "lastUpdated": "Diperbarui: Desember 2026",
+      "intro": "Melindungi privasi Anda adalah fondasi teknis Adawati. Kebijakan Privasi ini menjelaskan secara akurat proses yang berjalan murni di dalam browser Anda, data yang melalui titik akhir server kami, serta cara kerja penyimpanan lokal dan layanan pihak ketiga.",
+      "sections": [
+        {
+          "heading": "Alat lokal sisi klien (tanpa unggah file)",
+          "body": "Pembuat Kode QR, Kompresor Gambar, Pembuat Kata Sandi, Penghitung Kata & Karakter, serta Konverter Satuan bekerja sepenuhnya di dalam memori browser Anda. Gambar, draf teks, kata sandi yang dihasilkan, dan angka konversi Anda tidak pernah diunggah ataupun disimpan di server Adawati."
+        },
+        {
+          "heading": "Email Sementara melalui proxy server (/api/mailtm)",
+          "body": "Berbeda dari alat yang bekerja luring sepenuhnya, fitur Email Sementara meneruskan permintaan dari browser Anda melalui titik akhir proxy server Adawati (/api/mailtm) ke API eksternal Mail.tm (https://api.mail.tm) untuk mengambil domain aktif, membuat alamat sementara, memperoleh token sesi, dan mengambil pesan masuk. Server kami menerapkan pembatasan laju per IP beserta header no-store, serta tidak mencatat kredensial kotak masuk maupun menyimpan isi email di basis data mana pun. Token sesi tersimpan di memori aktif browser selama tab terbuka, pesan HTML ditampilkan di dalam bingkai terisolasi (sandbox), dan pengelolaan kotak masuk eksternal tunduk pada kebijakan Mail.tm. Jangan gunakan email sementara untuk perbankan, layanan resmi, atau akun sensitif."
+        },
+        {
+          "heading": "Formulir Kontak via /api/contact dan Google Apps Script",
+          "body": "Saat Anda mengirim formulir Hubungi Kami, browser mengirimkan informasi yang Anda masukkan—nama lengkap, alamat email, subjek, pesan, dan bahasa antarmuka aktif—melalui POST /api/contact. Server kami memvalidasi batas panjang dan format kolom, menerapkan pembatasan IP anti-penyalahgunaan, tidak menyimpan pesan ke basis data aplikasi, dan meneruskan data tervalidasi melalui webhook Google Apps Script yang dikonfigurasi di server ke kotak masuk dukungan kami di adawati.contact@gmail.com. Informasi ini digunakan semata-mata untuk membaca dan membalas pertanyaan atau masukan Anda."
+        },
+        {
+          "heading": "Penyimpanan lokal browser (localStorage)",
+          "body": "Adawati memakai localStorage browser hanya untuk menyimpan preferensi yang benar-benar diperlukan agar antarmuka berjalan sesuai pilihan Anda: bahasa pilihan (adawati_lang), tema terang atau gelap (adawati_theme), dan pilihan persetujuan privasi (adawati_cookie_consent). Anda dapat menghapus data ini kapan saja lewat pengaturan browser atau mengatur kategori opsional melalui «Pengaturan cookie» di bagian bawah halaman."
+        },
+        {
+          "heading": "Analitik, iklan, dan mitra pihak ketiga di masa mendatang",
+          "body": "Saat ini tidak ada skrip analitik pelacakan maupun skrip iklan yang aktif di Adawati. Apabila Google AdSense atau analitik kinerja diaktifkan di masa mendatang untuk menjaga akses gratis tanpa langganan, vendor pihak ketiga termasuk Google dapat menggunakan cookie atau pengenal lokal sesuai pilihan persetujuan Anda dan Kebijakan Cookie kami. Anda dapat meninjau atau mengatur preferensi iklan Google kapan saja di https://adssettings.google.com/."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Ketentuan Layanan",
+      "seoTitle": "Ketentuan Layanan | Adawati",
+      "seoDescription": "Aturan penggunaan wajar, penafian jaminan, dan tanggung jawab pengguna atas hasil alat gratis di Adawati.",
+      "lastUpdated": "Diperbarui: Desember 2026",
+      "intro": "Dengan mengakses atau menggunakan Adawati, Anda menyetujui Ketentuan Layanan ini agar seluruh alat web gratis kami tetap cepat, andal, dan aman bagi setiap pengunjung.",
+      "sections": [
+        {
+          "heading": "Akses gratis dan penggunaan yang wajar",
+          "body": "Seluruh utilitas dan panduan edukatif di Adawati disediakan gratis untuk keperluan pribadi, pendidikan, dan bisnis yang sah. Anda setuju untuk tidak menyalahgunakan titik akhir server (/api/mailtm atau /api/contact), tidak mengakali batas laju permintaan atau mengirim trafik otomatis berlebihan, dan tidak memakai Email Sementara untuk spam, phishing, penipuan, atau kegiatan melanggar hukum."
+        },
+        {
+          "heading": "Sifat alat bantu dan tanggung jawab memverifikasi hasil",
+          "body": "Alat di Adawati disediakan semata-mata sebagai alat bantu produktivitas «sebagaimana adanya» dan «sebagaimana tersedia» tanpa jaminan apa pun. Meskipun kami menguji faktor konversi, pengacakan kriptografis, dan penyandi dengan cermat, Anda bertanggung jawab penuh memverifikasi hasil penting sebelum menggunakannya—seperti memindai ulang kode QR sebelum cetak massal, memeriksa ketajaman gambar terkompresi, menyimpan kata sandi di pengelola sandi terpercaya, atau meninjau ulang angka untuk keputusan keuangan, hukum, medis, maupun teknik."
+        },
+        {
+          "heading": "Layanan pihak ketiga dan ketersediaan",
+          "body": "Beberapa fitur bergantung pada penyedia eksternal—secara khusus Mail.tm untuk domain dan penerimaan kotak masuk sementara, serta Google Apps Script untuk meneruskan kiriman formulir kontak. Karena penyedia eksternal beroperasi secara independen, Adawati tidak dapat menjamin ketersediaan domain pihak ketiga tanpa gangguan ataupun penerimaan alamat sementara oleh semua situs luar."
+        },
+        {
+          "heading": "Hak kekayaan intelektual, pembaruan, dan kontak",
+          "body": "Desain antarmuka, panduan asli, dan aset merek Adawati merupakan milik Adawati, sedangkan keluaran yang Anda buat secara lokal di perangkat (gambar terkompresi, kode QR, kata sandi, dan hitungan teks) tetap bebas Anda gunakan sepenuhnya. Kami dapat memperbarui ketentuan ini seiring pengembangan fitur baru. Untuk pertanyaan terkait ketentuan ini, hubungi adawati.contact@gmail.com."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Hubungi Kami",
+      "seoTitle": "Kontak — Dukungan & Masukan | Adawati",
+      "seoDescription": "Hubungi Adawati untuk melaporkan kendala teknis, mengusulkan alat browser baru, memperbaiki terjemahan, atau bertanya seputar privasi.",
+      "lastUpdated": "Balasan umumnya dalam 2 hari kerja",
+      "intro": "Adawati menyediakan jalur kontak langsung agar Anda dapat melaporkan gangguan teknis, mengusulkan utilitas baru, atau menanyakan cara kerja alat kami.",
+      "sections": [
+        {
+          "heading": "Identitas Platform & Kontak Resmi",
+          "body": "Adawati adalah platform utilitas web independen yang berjalan di browser. Anda dapat menghubungi kami melalui formulir di bawah ini atau mengirim email langsung ke adawati.contact@gmail.com."
+        },
+        {
+          "heading": "Topik yang Dapat Anda Kirimkan",
+          "body": "Silakan hubungi kami untuk melaporkan bug teknis (dengan menyertakan nama alat, browser, dan perangkat), mengusulkan alat atau satuan konversi baru, memberi saran terjemahan di enam bahasa, atau menanyakan kebijakan privasi dan kerja sama."
+        },
+        {
+          "heading": "Privasi Kontak & Waktu Respons",
+          "body": "Pesan dari formulir dikirim ke adawati.contact@gmail.com khusus untuk membaca dan membalas pertanyaan Anda, tanpa pembuatan akun atau penyimpanan di database Adawati. Harap jangan menyertakan kata sandi atau dokumen pribadi sensitif; kami berupaya membalas dalam 2 hari kerja."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Kebijakan Cookie",
+      "seoTitle": "Kebijakan Cookie | Adawati",
+      "seoDescription": "Penjelasan penyimpanan browser wajib, analitik masa depan, serta cookie periklanan Google AdSense dan DoubleClick.",
+      "lastUpdated": "Diperbarui: Desember 2026",
+      "intro": "Adawati menjaga penyimpanan browser tetap minimal dan transparan. Kebijakan Cookie ini menjelaskan penyimpanan apa saja yang diperlukan saat ini, bagaimana analitik atau cookie iklan berlaku jika diaktifkan kelak, serta cara mengelola pilihan Anda.",
+      "sections": [
+        {
+          "heading": "Penyimpanan wajib yang diperlukan (selalu aktif)",
+          "body": "Adawati memakai kunci localStorage esensial untuk menjalankan fungsi inti situs: mengingat bahasa pilihan (adawati_lang), menyimpan mode terang atau gelap (adawati_theme), dan mencatat pilihan spanduk privasi Anda (adawati_cookie_consent). Data wajib ini tidak melacak Anda di situs lain."
+        },
+        {
+          "heading": "Analitik performa (opsional dan saat ini tidak aktif)",
+          "body": "Adawati saat ini tidak memuat skrip analitik pelacakan pihak ketiga. Jika analitik performa opsional diperkenalkan di masa mendatang, penggunaannya dibatasi untuk mengukur keandalan alat serta kecepatan muat secara agregat, dan tetap nonaktif tanpa persetujuan Anda melalui pengaturan cookie."
+        },
+        {
+          "heading": "Google AdSense, Cookie Periklanan Google, dan DoubleClick",
+          "body": "Slot iklan di Adawati saat ini dinonaktifkan selama masa persiapan platform. Jika Google AdSense diaktifkan di masa mendatang untuk menjaga seluruh alat tetap gratis tanpa langganan, Google dan mitra periklanan pihak ketiga dapat menggunakan Cookie Periklanan Google—termasuk cookie DoubleClick—untuk menayangkan iklan yang relevan, membatasi frekuensi tayang, mengukur kinerja iklan, serta menyesuaikan iklan personal atau non-personal berdasarkan pilihan persetujuan Anda."
+        },
+        {
+          "heading": "Mengelola preferensi privasi cookie dan iklan Anda",
+          "body": "Anda dapat meninjau atau mengubah preferensi persetujuan Adawati kapan saja lewat tautan «Pengaturan cookie» di footer atau tombol Sesuaikan di bawah ini, maupun dengan menghapus penyimpanan dan memblokir cookie melalui pengaturan browser. Untuk mengatur atau menonaktifkan iklan personalisasi Google secara langsung, kunjungi https://adssettings.google.com/."
+        }
+      ]
+    }
+  },
+  "contactForm": {
+    "title": "Kirim pesan",
+    "nameLabel": "Nama lengkap",
+    "namePlaceholder": "Nama Anda",
+    "emailLabel": "Alamat email",
+    "emailPlaceholder": "nama@contoh.com",
+    "subjectLabel": "Subjek",
+    "subjectPlaceholder": "Usulan alat atau masukan",
+    "messageLabel": "Pesan",
+    "messagePlaceholder": "Tulis pesan Anda di sini...",
+    "submitButton": "Kirim pesan",
+    "submittingButton": "Mengirim pesan...",
+    "successTitle": "Pesan terkirim",
+    "successDesc": "Terima kasih telah menghubungi Adawati. Pesan Anda telah dikirim ke tim kami dan kami berupaya membalas dalam 2 hari kerja.",
+    "sendAnother": "Kirim pesan lagi",
+    "errorRequired": "Harap isi semua kolom wajib.",
+    "errorEmail": "Masukkan alamat email yang valid.",
+    "errorTooShort": "Masukkan minimal 2 karakter untuk nama dan subjek, serta minimal 10 karakter untuk pesan Anda.",
+    "errorTooLong": "Satu atau beberapa kolom melebihi batas panjang maksimum yang diizinkan.",
+    "errorRateLimit": "Terlalu banyak pesan dikirim baru-baru ini. Harap tunggu beberapa menit sebelum mencoba lagi.",
+    "errorUnavailable": "Pengiriman otomatis melalui formulir belum dikonfigurasi. Silakan kirim email langsung ke alamat di atas.",
+    "errorSendFailed": "Pesan Anda belum dapat dikirim saat ini. Silakan coba lagi sebentar atau hubungi kami via email langsung.",
+    "directEmailLabel": "Email langsung"
+  },
+  "cookiesBanner": {
+    "title": "Preferensi Privasi & Cookie",
+    "message": "Kami memakai penyimpanan esensial untuk mengingat bahasa dan tema Anda.",
+    "acceptAll": "Terima semua",
+    "rejectOptional": "Esensial saja",
+    "customize": "Sesuaikan",
+    "savePreferences": "Simpan preferensi",
+    "modalTitle": "Atur Preferensi Cookie",
+    "necessaryTitle": "Penyimpanan Wajib",
+    "necessaryDesc": "Diperlukan untuk mengingat bahasa, mode gelap/terang, dan persetujuan Anda.",
+    "analyticsTitle": "Analitik Performa",
+    "analyticsDesc": "Membantu kami memahami alat yang paling bermanfaat bagi pengguna.",
+    "adsTitle": "Dukungan Iklan",
+    "adsDesc": "Mendukung agar semua alat tetap gratis tanpa biaya langganan.",
+    "alwaysActive": "Selalu aktif",
+    "manageLink": "Pengaturan cookie"
+  },
+  "footer": {
+    "description": "Alat web gratis dan cepat yang berjalan di browser tanpa pendaftaran atau unggah file pribadi.",
+    "toolsHeading": "Alat",
+    "legalHeading": "Legal",
+    "languagesHeading": "Bahasa",
+    "copyright": "Hak cipta dilindungi.",
+    "privacySummary": "Utamakan privasi · Berjalan lokal di browser",
+    "sitemapLabel": "Peta situs",
+    "adsTxtLabel": "ads.txt"
+  }
+}

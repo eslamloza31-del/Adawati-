@@ -1,0 +1,3 @@
+# Adawati ads.txt
+# Advertising is currently disabled (SITE_CONFIG.ads.enabled = false).
+# Add your authorized Google AdSense publisher record here once approved and ready for activation.

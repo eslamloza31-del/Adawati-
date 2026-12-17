@@ -1,0 +1,753 @@
+{
+  "meta": {
+    "brandName": "Adawati",
+    "brandTagline": "Herramientas gratuitas en tu navegador sin registro",
+    "homeTitle": "Adawati — Herramientas Web Gratuitas Sin Registro",
+    "homeDescription": "Utilidades web gratuitas sin registro: correo temporal, generador QR, compresor de imágenes, contraseñas seguras, contador de palabras y conversor.",
+    "ogSiteName": "Adawati",
+    "skipToContent": "Ir al contenido principal",
+    "notFoundTitle": "Página no encontrada",
+    "notFoundDesc": "La página solicitada no existe o fue movida. Vuelve al inicio para explorar todas las herramientas.",
+    "notFoundBack": "Volver al inicio"
+  },
+  "nav": {
+    "home": "Inicio",
+    "tools": "Herramientas",
+    "guides": "Guías",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "searchPlaceholder": "Buscar herramienta...",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "languageLabel": "Cambiar idioma",
+    "themeLight": "Cambiar a modo claro",
+    "themeDark": "Cambiar a modo oscuro",
+    "mainNavLabel": "Navegación principal"
+  },
+  "hero": {
+    "title": "Tus herramientas diarias directamente en el navegador",
+    "subtitle": "Utilidades rápidas y gratuitas diseñadas para móvil y escritorio. Sin registros, sin suscripciones y con procesamiento local en tu dispositivo.",
+    "searchPlaceholder": "Buscar: correo, QR, imágenes...",
+    "clearSearch": "Limpiar",
+    "noResultsTitle": "No se encontraron herramientas",
+    "noResultsDesc": "Prueba con otra palabra clave o cambia de categoría para ver todas las opciones.",
+    "popularLabel": "Más populares",
+    "browseAll": "Ver todas"
+  },
+  "categories": {
+    "all": "Todas",
+    "privacy": "Privacidad y Seguridad",
+    "media": "Imágenes y Medios",
+    "text": "Texto y Redacción",
+    "utilities": "Utilidades"
+  },
+  "home": {
+    "toolsSectionTitle": "Catálogo de herramientas gratuitas",
+    "toolsSectionSubtitle": "Elige una herramienta y úsala al instante en una interfaz limpia y veloz.",
+    "openTool": "Abrir herramienta",
+    "whyTitle": "¿Por qué elegir Adawati?",
+    "whySubtitle": "Diseñada para responder al instante en teléfonos móviles respetando siempre tu privacidad.",
+    "whyItems": [
+      {
+        "title": "Privacidad local en tu dispositivo",
+        "description": "La compresión de imágenes, contraseñas, conteo de palabras y conversión de unidades se ejecutan en tu navegador sin subir archivos."
+      },
+      {
+        "title": "Sin registro ni suscripciones",
+        "description": "No pedimos tu correo ni crear una cuenta. Abre la herramienta y obtén resultados en segundos."
+      },
+      {
+        "title": "Diseño pensado para móvil",
+        "description": "Botones táctiles amplios de al menos 44px, contraste legible bajo el sol o en modo oscuro."
+      },
+      {
+        "title": "Disponible en seis idiomas",
+        "description": "Soporte completo en árabe (RTL), inglés, francés, español, turco e indonesio."
+      }
+    ],
+    "privacyTitle": "Privacidad y seguridad integradas",
+    "privacySubtitle": "Cada herramienta reduce al mínimo el intercambio de datos y prioriza la ejecución local.",
+    "privacyItems": [
+      {
+        "title": "Procesamiento local en tu navegador",
+        "description": "La compresión de imágenes, códigos QR, contraseñas, conteo de palabras y conversión de unidades ocurren en tu dispositivo sin subir archivos."
+      },
+      {
+        "title": "Aleatoriedad criptográfica Web Crypto",
+        "description": "Las contraseñas se generan en tu navegador mediante Web Crypto API sin enviarse a ningún servidor."
+      },
+      {
+        "title": "Aislamiento con correo temporal",
+        "description": "Separa tu bandeja personal de registros rápidos y genera una nueva dirección desechable cuando lo necesites."
+      },
+      {
+        "title": "Preferencias claras sin rastreo oculto",
+        "description": "Idioma, tema visual y consentimiento de cookies se guardan localmente bajo tu control."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faqSubtitle": "Respuestas directas sobre privacidad, ejecución local y acceso gratuito.",
+    "faqItems": [
+      {
+        "q": "¿Todas las herramientas de Adawati son gratuitas y sin registro?",
+        "a": "Sí. Puedes usar cualquiera de las seis utilidades al instante sin crear cuenta ni suscripción."
+      },
+      {
+        "q": "¿Se suben mis imágenes o textos a internet al procesarlos?",
+        "a": "No. La compresión, los códigos QR, las contraseñas, el conteo de palabras y la conversión se ejecutan localmente en tu navegador."
+      },
+      {
+        "q": "¿Cómo funciona el Correo Temporal?",
+        "a": "Se conecta mediante Mail.tm para ofrecer una bandeja temporal activa que comprueba nuevos mensajes cada 10 segundos."
+      },
+      {
+        "q": "¿Está optimizado para iPhone y modo oscuro?",
+        "a": "Sí, incluye botones táctiles de al menos 44px, cero desplazamiento horizontal, modo claro y oscuro y seis idiomas."
+      }
+    ],
+    "resultsCountLabel": "herramientas disponibles"
+  },
+  "ads": {
+    "label": "Publicidad",
+    "placeholderTitle": "Espacio publicitario reservado",
+    "placeholderDesc": "Altura reservada para evitar saltos visuales durante la carga."
+  },
+  "toolCommon": {
+    "guideTitle": "Guía completa y modo de uso",
+    "faqTitle": "Preguntas frecuentes",
+    "relatedTitle": "Herramientas sugeridas",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "download": "Descargar",
+    "reset": "Restablecer",
+    "clear": "Limpiar",
+    "backToTools": "Todas las herramientas",
+    "loadingTool": "Cargando herramienta...",
+    "privacyNote": "Funciona gratis en tu navegador sin registro.",
+    "errorGeneric": "Ocurrió un error inesperado. Inténtalo de nuevo.",
+    "retry": "Reintentar",
+    "breadcrumbHome": "Inicio",
+    "breadcrumbLabel": "Ruta de navegación",
+    "educationalGuidesTitle": "Guías educativas para esta herramienta",
+    "readGuide": "Leer guía",
+    "minutesRead": "min de lectura"
+  },
+  "guidesPage": {
+    "seoTitle": "Guías prácticas y tutoriales web | Adawati",
+    "seoDescription": "Guías claras sobre correo temporal, impresión de códigos QR, compresión local de imágenes, entropía de contraseñas, conteo de palabras y unidades.",
+    "title": "Guías educativas y tutoriales",
+    "subtitle": "Artículos prácticos que explican el funcionamiento técnico, la privacidad local y los mejores ajustes para cada utilidad de Adawati.",
+    "filterAll": "Todas las guías",
+    "minutesRead": "min de lectura",
+    "readArticle": "Leer artículo",
+    "keyTakeawaysTitle": "Puntos clave",
+    "tocTitle": "En esta guía",
+    "tryToolTitle": "¿Listo para probarlo?",
+    "tryToolButton": "Abrir herramienta interactiva",
+    "relatedGuidesTitle": "Guías relacionadas",
+    "relatedToolsTitle": "Herramientas sugeridas",
+    "faqTitle": "Preguntas habituales",
+    "publishedLabel": "Publicado",
+    "updatedLabel": "Actualizado",
+    "backToGuides": "Todas las guías",
+    "notFoundTitle": "Guía no encontrada",
+    "notFoundDesc": "Este artículo educativo no está disponible en el idioma seleccionado o fue movido."
+  },
+  "tools": {
+    "temp-mail": {
+      "name": "Correo Temporal",
+      "shortDesc": "Genera una bandeja desechable al instante para recibir códigos de verificación y evitar spam.",
+      "seoTitle": "Correo Temporal Gratis e Instantáneo | Adawati",
+      "seoDescription": "Crea un correo temporal gratis en segundos sin registro para recibir códigos de verificación con actualización cada 10 segundos.",
+      "guide": [
+        {
+          "heading": "¿Qué es un correo temporal y cuándo conviene usarlo?",
+          "body": "Un correo temporal es una bandeja desechable diseñada para registros rápidos en portales web, descargas de recursos gratuitos, pruebas de formularios o acceso puntual a servicios desconocidos sin exponer tu dirección personal o laboral. Muchas páginas solicitan confirmar tu email antes de habilitar una vista previa y luego incorporan tu contacto en listas publicitarias recurrentes. Con el Correo Temporal de Adawati recibes una dirección operativa apenas abres la herramienta, sin crear contraseñas ni verificar tu teléfono."
+        },
+        {
+          "heading": "Funcionamiento y actualización automática cada 10 segundos",
+          "body": "Al cargar la página, la aplicación consulta la API de Mail.tm para seleccionar un dominio activo, crear una cuenta aleatoria y generar un token de sesión seguro. Pulsa Copiar dirección para pegarla en cualquier formulario web. Tu navegador comprueba la llegada de nuevos mensajes automáticamente cada 10 segundos respetando el límite técnico de 8 peticiones por segundo para garantizar estabilidad. También puedes actualizar manualmente en cualquier momento, alternar entre la vista HTML formateada y texto plano, o generar una nueva dirección con un toque."
+        },
+        {
+          "heading": "Recomendaciones prácticas de seguridad y privacidad",
+          "body": "Utiliza direcciones desechables únicamente para pruebas de software, descargas temporales y registros no sensibles. Nunca las emplees para cuentas bancarias, portales oficiales o servicios permanentes que puedan requerir recuperación de contraseña en el futuro."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Cuánto tiempo dura activa la dirección temporal?",
+          "a": "Permanece activa durante tu sesión para recibir mensajes de verificación a corto plazo."
+        },
+        {
+          "q": "¿Necesito registrarme para leer los correos?",
+          "a": "No. La bandeja y el acceso se crean automáticamente al abrir la página."
+        },
+        {
+          "q": "¿Por qué tarda unos segundos en llegar un correo?",
+          "a": "Algunos servidores demoran entre 10 y 30 segundos en entregar. La bandeja se actualiza cada 10 segundos automáticamente."
+        },
+        {
+          "q": "¿Puedo enviar correos desde esta dirección?",
+          "a": "No, la herramienta es solo de recepción para proteger la seguridad y evitar abusos."
+        }
+      ],
+      "ui": {
+        "addressLabel": "Tu dirección temporal activa",
+        "copyAddress": "Copiar dirección",
+        "newAddress": "Nueva dirección",
+        "refreshNow": "Actualizar",
+        "autoRefreshNote": "Actualización automática cada 10s",
+        "nextRefreshIn": "Próxima revisión en",
+        "seconds": "s",
+        "creatingAccount": "Creando bandeja temporal...",
+        "inboxTitle": "Bandeja de entrada",
+        "inboxEmptyTitle": "La bandeja está vacía",
+        "inboxEmptyDesc": "Copia la dirección superior y úsala donde necesites; los mensajes llegarán aquí automáticamente.",
+        "fromLabel": "De",
+        "subjectLabel": "Asunto",
+        "receivedLabel": "Recibido",
+        "noSubject": "(Sin asunto)",
+        "selectMessagePrompt": "Selecciona un mensaje para leer su contenido.",
+        "backToInbox": "Volver a mensajes",
+        "deleteAccountNotice": "Consejo: no uses correo temporal para bancos o cuentas permanentes.",
+        "rateLimitError": "Límite temporal alcanzado (8 req/s). Espera unos segundos e inténtalo de nuevo.",
+        "networkError": "No se pudo conectar con el servicio de correo temporal. Revisa tu conexión.",
+        "poweredBy": "Impulsado por Mail.tm",
+        "domainLabel": "Dominio activo",
+        "loadingMessage": "Cargando mensaje...",
+        "htmlViewLabel": "Vista HTML",
+        "textViewLabel": "Texto plano",
+        "attachmentsLabel": "Adjuntos"
+      }
+    },
+    "qr-generator": {
+      "name": "Generador de Código QR",
+      "shortDesc": "Convierte enlaces, textos o redes Wi-Fi en códigos QR de alta resolución con descarga PNG.",
+      "seoTitle": "Generador de Códigos QR Gratis con Descarga PNG | Adawati",
+      "seoDescription": "Crea códigos QR personalizados para enlaces, textos y Wi-Fi en tu navegador con colores ajustables y descarga PNG o SVG.",
+      "guide": [
+        {
+          "heading": "Crea códigos QR listos para imprimir en cuestión de segundos",
+          "body": "Los códigos QR conectan folletos, tarjetas de presentación, carteles y cartas de restaurantes con contenido digital al instante sin obligar a nadie a escribir direcciones largas. Con el generador de Adawati solo escribe o pega tu enlace, texto o datos de acceso para ver el código generado en tiempo real. Además, cuentas con accesos rápidos preconfigurados para insertar un sitio web, credenciales de red Wi-Fi o un enlace de correo electrónico con un solo toque."
+        },
+        {
+          "heading": "Personaliza tamaño, contraste de colores y corrección de errores",
+          "body": "Elige resoluciones desde 256px para uso ligero en pantalla hasta 1024px para impresiones nítidas en papel o cartelería. Ajusta el color del código y del fondo combinando con tu identidad visual, manteniendo siempre un alto contraste para que cualquier cámara móvil reconozca el patrón rápidamente incluso con poca luz. Configurar la corrección de errores (L 7%, M 15%, Q 25%, H 30%) permite que el código siga siendo legible aunque sufra pequeños roces."
+        },
+        {
+          "heading": "Generación local sin seguimiento ni fecha de caducidad",
+          "body": "La matriz QR se codifica localmente dentro de tu navegador sin pasar por acortadores ni servidores de rastreo externos. Tus códigos funcionan para siempre y pueden descargarse al instante en formato PNG o SVG vectorial."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Caducan los códigos QR generados aquí?",
+          "a": "No, los datos se codifican directamente en el patrón QR sin servidores intermedios."
+        },
+        {
+          "q": "¿Qué nivel de corrección de errores conviene elegir?",
+          "a": "Medio (15%) sirve para uso general y Alto (30%) es ideal para impresiones exteriores."
+        },
+        {
+          "q": "¿Puedo usar colores personalizados?",
+          "a": "Sí, procurando que el código sea claramente más oscuro que el fondo."
+        },
+        {
+          "q": "¿Cuándo descargar PNG o SVG?",
+          "a": "PNG es ideal para compartir y documentos; SVG para diseño gráfico y gran formato."
+        }
+      ],
+      "ui": {
+        "inputLabel": "Texto o URL",
+        "inputPlaceholder": "https://ejemplo.com o cualquier texto...",
+        "sizeLabel": "Resolución (px)",
+        "errorCorrectionLabel": "Corrección de errores",
+        "ecLow": "Bajo (7%)",
+        "ecMedium": "Medio (15%)",
+        "ecQuartile": "Cuartil (25%)",
+        "ecHigh": "Alto (30%)",
+        "fgColorLabel": "Color del código",
+        "bgColorLabel": "Color de fondo",
+        "marginLabel": "Margen",
+        "previewLabel": "Vista previa",
+        "downloadPng": "Descargar PNG",
+        "downloadSvg": "Descargar SVG",
+        "emptyWarning": "Introduce un texto o URL para generar el QR.",
+        "presetUrl": "Sitio web",
+        "presetWifi": "Wi-Fi",
+        "presetEmail": "Correo",
+        "capacityError": "El texto supera la capacidad máxima del código QR",
+        "encodeError": "No se pudo codificar el código QR"
+      }
+    },
+    "image-compressor": {
+      "name": "Compresor de Imágenes",
+      "shortDesc": "Reduce el peso de imágenes JPG, PNG y WebP dentro del navegador viendo el porcentaje ahorrado.",
+      "seoTitle": "Compresor de Imágenes Online Local y Gratis | Adawati",
+      "seoDescription": "Comprime imágenes JPG, PNG y WebP localmente en tu navegador sin subir archivos a servidores, comparando calidad y ahorro real.",
+      "guide": [
+        {
+          "heading": "Por qué comprimir imágenes localmente en tu navegador",
+          "body": "Muchos compresores en línea obligan a subir fotos personales, facturas o diseños confidenciales a servidores remotos solo para reducir su peso. Adawati procesa cada imagen directamente en tu teléfono u ordenador mediante la API nativa HTML5 Canvas dentro del navegador, de modo que tus archivos nunca abandonan el dispositivo ni consumen datos extra de subida."
+        },
+        {
+          "heading": "Control de calidad, ancho máximo y porcentaje de ahorro inmediato",
+          "body": "Arrastra o selecciona una imagen para comparar de inmediato el peso original, el tamaño comprimido y el porcentaje exacto ahorrado. Ajusta la calidad entre 10% y 100%: valores entre 75% y 85% suelen reducir más de la mitad del archivo sin pérdida perceptible para el ojo humano. También puedes limitar el ancho máximo en píxeles para adaptar fotografías de alta resolución a blogs, tiendas online y correos electrónicos."
+        },
+        {
+          "heading": "Conversión moderna a WebP, JPEG y PNG sin marcas de agua",
+          "body": "Exporta en formato WebP recomendado por buscadores para acelerar tus páginas web y mejorar las métricas de rendimiento, o conserva JPEG y PNG cuando necesites máxima compatibilidad. Descarga el archivo optimizado al instante sin límites diarios."
+        },
+        {
+          "heading": "Mejora el rendimiento móvil y ahorra espacio en la nube",
+          "body": "Reducir el peso de tus fotografías antes de subirlas a tiendas en línea, currículums en PDF o formularios administrativos acelera la carga en redes móviles lentas y reduce el consumo de almacenamiento en tu teléfono."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Se suben mis imágenes a algún servidor?",
+          "a": "Nunca. Todo el procesamiento ocurre en la memoria de tu navegador."
+        },
+        {
+          "q": "¿Qué formatos acepta?",
+          "a": "Puedes comprimir JPG, PNG y WebP y guardar en WebP, JPEG o PNG."
+        },
+        {
+          "q": "¿Por qué PNG ahorra menos en fotografías?",
+          "a": "PNG es un formato sin pérdida; para fotos elige WebP o JPEG para reducir más peso."
+        },
+        {
+          "q": "¿Hay límite de archivos?",
+          "a": "No, puedes comprimir todas las imágenes que quieras gratis y sin marcas de agua."
+        }
+      ],
+      "ui": {
+        "dropzoneTitle": "Arrastra una imagen o haz clic para elegir",
+        "dropzoneSubtitle": "Procesado 100% local en tu navegador",
+        "selectFileButton": "Seleccionar imagen",
+        "supportedFormats": "Soporta JPG, PNG, WebP",
+        "qualityLabel": "Calidad",
+        "maxWidthLabel": "Ancho máximo (px)",
+        "outputFormatLabel": "Formato de salida",
+        "formatAuto": "Auto (WebP/JPEG)",
+        "formatJpeg": "JPEG",
+        "formatWebp": "WebP",
+        "formatPng": "PNG",
+        "originalLabel": "Original",
+        "compressedLabel": "Comprimida",
+        "savedLabel": "Ahorro",
+        "dimensionsLabel": "Dimensiones",
+        "compressing": "Comprimiendo imagen...",
+        "downloadCompressed": "Descargar imagen",
+        "compressAnother": "Comprimir otra imagen",
+        "invalidFileError": "Selecciona una imagen válida (JPG, PNG o WebP).",
+        "noSavingsNote": "La imagen ya está muy optimizada; prueba reducir la calidad o usar WebP.",
+        "privacyBadge": "100% local — cero subidas"
+      }
+    },
+    "password-generator": {
+      "name": "Generador de Contraseñas",
+      "shortDesc": "Crea contraseñas aleatorias seguras localmente con indicador de fuerza y entropía.",
+      "seoTitle": "Generador de Contraseñas Seguras y Aleatorias | Adawati",
+      "seoDescription": "Genera contraseñas fuertes e imposibles de adivinar localmente en tu navegador mediante Web Crypto API con medidor de entropía.",
+      "guide": [
+        {
+          "heading": "Seguridad basada en aleatoriedad criptográfica real",
+          "body": "Reutilizar una misma contraseña en distintos portales o modificar fechas conocidas expone todas tus cuentas si alguna plataforma sufre una filtración de datos. Contar con una clave independiente y aleatoria por servicio es la defensa más eficaz. Nuestro generador utiliza la interfaz Web Crypto API del navegador (crypto.getRandomValues) en lugar de funciones matemáticas simples, produciendo cadenas verdaderamente impredecibles."
+        },
+        {
+          "heading": "Longitud recomendada, entropía y exclusión de caracteres confusos",
+          "body": "Los especialistas en ciberseguridad recomiendan priorizar la longitud utilizando al menos entre 14 y 16 caracteres para cuentas de correo, banca y almacenamiento en la nube. Combinar mayúsculas, minúsculas, dígitos y símbolos multiplica el espacio de búsqueda medido en bits por nuestro indicador de entropía. Si necesitas teclear la clave manualmente en otro dispositivo, activa la opción para excluir caracteres visualmente ambiguos como 0, O, l, I y 1."
+        },
+        {
+          "heading": "Generación privada sin almacenamiento en la nube",
+          "body": "Cada contraseña se crea exclusivamente en la memoria temporal de tu navegador y desaparece al cerrar o recargar la pestaña. Cópiala directamente en tu gestor de contraseñas favorito y complementa siempre con verificación en dos pasos."
+        },
+        {
+          "heading": "Consejos rápidos para proteger tus cuentas personales",
+          "body": "Evita usar palabras del diccionario o variantes de tu nombre, genera una clave distinta para cada servicio importante y revisa periódicamente el indicador de entropía para garantizar que tus accesos resistan ataques automatizados."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Se guardan las contraseñas generadas?",
+          "a": "No. Se generan localmente en la memoria del navegador y desaparecen al cerrar."
+        },
+        {
+          "q": "¿Qué longitud es recomendable?",
+          "a": "Al menos 14 a 20 caracteres con distintos tipos de símbolos."
+        },
+        {
+          "q": "¿Para qué sirve excluir caracteres ambiguos?",
+          "a": "Evita confusiones visuales entre 0 y O o entre 1 y l."
+        },
+        {
+          "q": "¿Cómo se calcula la fuerza?",
+          "a": "Mediante la entropía en bits basada en la longitud y el conjunto de caracteres."
+        }
+      ],
+      "ui": {
+        "generatedLabel": "Contraseña generada",
+        "generateButton": "Generar nueva",
+        "lengthLabel": "Longitud",
+        "uppercaseLabel": "Mayúsculas (A-Z)",
+        "lowercaseLabel": "Minúsculas (a-z)",
+        "numbersLabel": "Números (0-9)",
+        "symbolsLabel": "Símbolos (!@#$%)",
+        "excludeAmbiguousLabel": "Excluir caracteres ambiguos (0, O, l, 1)",
+        "strengthLabel": "Fuerza",
+        "strengthWeak": "Débil",
+        "strengthFair": "Aceptable",
+        "strengthGood": "Fuerte",
+        "strengthStrong": "Muy fuerte",
+        "entropyLabel": "Entropía",
+        "bitsUnit": "bits",
+        "noCharsetWarning": "Selecciona al menos un tipo de caracteres.",
+        "recentHistoryTitle": "Historial de sesión"
+      }
+    },
+    "word-counter": {
+      "name": "Contador de Palabras",
+      "shortDesc": "Cuenta palabras, caracteres, oraciones, párrafos y tiempo de lectura al instante.",
+      "seoTitle": "Contador de Palabras y Caracteres Gratis | Adawati",
+      "seoDescription": "Calcula palabras, caracteres con y sin espacios, oraciones, párrafos y tiempo estimado de lectura al instante en tu navegador.",
+      "guide": [
+        {
+          "heading": "Métricas en tiempo real para redactores, estudiantes y SEO",
+          "body": "Tanto si preparas un título o meta descripción SEO con límites estrictos de caracteres, como si necesitas cumplir un mínimo de palabras en un ensayo universitario o redactar un guion audiovisual, disponer de estadísticas instantáneas agiliza todo el proceso. El contador de Adawati analiza con exactitud textos en español, árabe y otros alfabetos, ignorando espacios duplicados para ofrecer cifras limpias."
+        },
+        {
+          "heading": "Tiempo de lectura, locución y análisis de palabras frecuentes",
+          "body": "Al escribir o pegar cualquier texto, los paneles numéricos se actualizan al instante mostrando palabras totales, caracteres con y sin espacios, oraciones, párrafos y líneas. Además, estima el tiempo aproximado de lectura silenciosa a 200 palabras por minuto y de exposición oral a 130 palabras por minuto, junto con una lista de los términos más repetidos para ayudarte a mejorar la variedad del vocabulario."
+        },
+        {
+          "heading": "Privacidad garantizada dentro de tu dispositivo",
+          "body": "Todo el análisis se realiza localmente dentro de la pestaña de tu navegador: ningún borrador que pegues o escribas se envía a servidores externos ni queda almacenado."
+        },
+        {
+          "heading": "Utilidad práctica para redacción digital y académica",
+          "body": "Comprobar el número exacto de líneas, párrafos y caracteres sin espacios facilita ajustar textos para redes sociales, resúmenes ejecutivos, traducciones profesionales y trabajos académicos con requisitos estrictos de extensión."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Funciona con tildes y otros alfabetos?",
+          "a": "Sí, utiliza segmentación Unicode compatible con múltiples idiomas."
+        },
+        {
+          "q": "¿Se guarda el texto que pego?",
+          "a": "No, todo ocurre localmente en la pestaña del navegador."
+        },
+        {
+          "q": "¿Cómo se calcula el tiempo de lectura?",
+          "a": "A una velocidad media de 200 palabras por minuto para lectura y 130 para oratoria."
+        },
+        {
+          "q": "¿Sirve para límites SEO y redes sociales?",
+          "a": "Sí, el conteo exacto de caracteres te ayuda a respetar los límites recomendados."
+        }
+      ],
+      "ui": {
+        "inputLabel": "Escribe o pega tu texto",
+        "inputPlaceholder": "Empieza a escribir o pega texto aquí...",
+        "pasteSample": "Insertar ejemplo",
+        "sampleText": "Las herramientas web rápidas que funcionan en el navegador facilitan tareas diarias sin registros y protegen tu privacidad manteniendo tus datos en tu propio dispositivo.",
+        "wordsLabel": "Palabras",
+        "charactersLabel": "Caracteres (con espacios)",
+        "charsNoSpacesLabel": "Caracteres (sin espacios)",
+        "sentencesLabel": "Oraciones",
+        "paragraphsLabel": "Párrafos",
+        "linesLabel": "Líneas",
+        "readingTimeLabel": "Tiempo de lectura",
+        "speakingTimeLabel": "Tiempo de habla",
+        "minutesUnit": "min",
+        "secondsUnit": "s",
+        "topKeywordsTitle": "Palabras más repetidas",
+        "occurrencesLabel": "veces"
+      }
+    },
+    "unit-converter": {
+      "name": "Conversor de Unidades",
+      "shortDesc": "Convierte longitud, peso, temperatura, volumen, datos, velocidad, área y tiempo con precisión.",
+      "seoTitle": "Conversor de Unidades Completo y Rápido | Adawati",
+      "seoDescription": "Convierte kilómetros a millas, kilogramos a libras, Celsius a Fahrenheit, GB a MB, áreas y volúmenes con precisión al instante.",
+      "guide": [
+        {
+          "heading": "Conversiones instantáneas métricas, imperiales y digitales",
+          "body": "Estudiantes, viajeros, cocineros, programadores e ingenieros necesitan pasar a menudo entre diferentes sistemas de medida: traducir kilómetros a millas durante un viaje, ajustar temperaturas de recetas entre Fahrenheit y Celsius, o comparar capacidades digitales entre bytes, megabytes, gigabytes y terabytes. El conversor de Adawati reúne ocho categorías esenciales en una interfaz ordenada y cómoda tanto en móviles como en ordenadores."
+        },
+        {
+          "heading": "Intercambio bidireccional rápido con un solo toque",
+          "body": "Elige la categoría en la barra superior (Longitud, Peso, Temperatura, Volumen, Datos, Velocidad, Área o Tiempo), introduce tu valor numérico y selecciona las unidades de origen y destino. El resultado se calcula al instante mientras escribes con alineación tabular clara, y puedes pulsar el botón de intercambio para invertir las unidades o copiar la cifra final con su escala de referencia."
+        },
+        {
+          "heading": "Factores científicos estándar listos en el navegador",
+          "body": "Basado en constantes internacionales SI y desplazamientos térmicos exactos, admite números decimales y temperaturas negativas localmente sin depender de conexión continua."
+        },
+        {
+          "heading": "Casos de uso habituales en viajes, estudios y desarrollo",
+          "body": "Tanto si necesitas calcular la equivalencia entre hectáreas y acres en proyectos inmobiliarios, convertir velocidades de viento en nudos a kilómetros por hora o revisar tamaños de archivos entre kilobytes y gigabytes, obtendrás el resultado exacto al instante."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "¿Qué categorías incluye?",
+          "a": "Longitud, Peso, Temperatura, Volumen, Datos, Velocidad, Área y Tiempo."
+        },
+        {
+          "q": "¿Admite temperaturas negativas?",
+          "a": "Sí, tanto valores negativos como decimales en °C, °F y K."
+        },
+        {
+          "q": "¿Los datos usan base 1024?",
+          "a": "Sí, siguen los múltiplos binarios de 1024 estándar en informática."
+        },
+        {
+          "q": "¿Cómo invierto la conversión?",
+          "a": "Pulsa el botón de intercambio entre las dos unidades."
+        }
+      ],
+      "ui": {
+        "categoryLabel": "Categoría",
+        "valueLabel": "Valor",
+        "fromLabel": "De",
+        "toLabel": "A",
+        "swapLabel": "Intercambiar unidades",
+        "resultLabel": "Resultado",
+        "formulaLabel": "Escala de referencia",
+        "invalidNumber": "Introduce un número válido.",
+        "categories": {
+          "length": "Longitud",
+          "weight": "Peso",
+          "temperature": "Temperatura",
+          "volume": "Volumen",
+          "data": "Datos",
+          "speed": "Velocidad",
+          "area": "Área",
+          "time": "Tiempo"
+        },
+        "units": {
+          "m": "Metro (m)",
+          "km": "Kilómetro (km)",
+          "cm": "Centímetro (cm)",
+          "mm": "Milímetro (mm)",
+          "mi": "Milla (mi)",
+          "yd": "Yarda (yd)",
+          "ft": "Pie (ft)",
+          "in": "Pulgada (in)",
+          "kg": "Kilogramo (kg)",
+          "g": "Gramo (g)",
+          "mg": "Miligramo (mg)",
+          "lb": "Libra (lb)",
+          "oz": "Onza (oz)",
+          "t": "Tonelada (t)",
+          "c": "Celsius (°C)",
+          "f": "Fahrenheit (°F)",
+          "k": "Kelvin (K)",
+          "l": "Litro (L)",
+          "ml": "Mililitro (mL)",
+          "gal": "Galón US (gal)",
+          "cup": "Taza (cup)",
+          "m3": "Metro cúbico (m³)",
+          "b": "Byte (B)",
+          "kb": "Kilobyte (KB)",
+          "mb": "Megabyte (MB)",
+          "gb": "Gigabyte (GB)",
+          "tb": "Terabyte (TB)",
+          "mps": "Metros/seg (m/s)",
+          "kph": "Km/hora (km/h)",
+          "mph": "Millas/hora (mph)",
+          "knot": "Nudo (kn)",
+          "sqm": "Metro cuadrado (m²)",
+          "sqkm": "Km cuadrado (km²)",
+          "sqft": "Pie cuadrado (ft²)",
+          "ha": "Hectárea (ha)",
+          "acre": "Acre (ac)",
+          "s": "Segundo (s)",
+          "min": "Minuto (min)",
+          "h": "Hora (h)",
+          "d": "Día (d)",
+          "wk": "Semana (wk)"
+        }
+      }
+    }
+  },
+  "legal": {
+    "about": {
+      "title": "Sobre Adawati",
+      "seoTitle": "Sobre Adawati — Herramientas web gratuitas",
+      "seoDescription": "Conoce la misión de Adawati, su arquitectura privada en el navegador, sus guías prácticas y sus seis idiomas sin registro.",
+      "lastUpdated": "Actualizado: diciembre 2026",
+      "intro": "Adawati es una plataforma independiente de utilidades web gratuitas diseñada para resolver tareas digitales cotidianas con rapidez, sin registros obligatorios, suscripciones ni programas pesados.",
+      "sections": [
+        {
+          "heading": "Nuestra misión y seis utilidades gratuitas",
+          "body": "Ya necesites proteger tu buzón real con Correo Temporal, crear códigos QR para enlaces o redes Wi-Fi, comprimir imágenes localmente, generar contraseñas de alta entropía, contar palabras y tiempo de lectura o convertir unidades científicas y digitales, Adawati reúne seis herramientas enfocadas en un entorno limpio y listo al instante."
+        },
+        {
+          "heading": "Ingeniería orientada a la privacidad en tu navegador",
+          "body": "Comprimir fotos personales, generar claves o revisar borradores no debería obligarte a subir tus archivos a bases de datos remotas. El Compresor de Imágenes, Generador QR, Generador de Contraseñas, Contador de Palabras y Conversor de Unidades operan localmente mediante HTML5 Canvas, Web Crypto y JavaScript, reservando las peticiones de servidor solo cuando la función lo requiere técnicamente (/api/mailtm y /api/contact)."
+        },
+        {
+          "heading": "Guías educativas originales y rigor técnico",
+          "body": "Junto a cada utilidad interactiva, Adawati publica guías originales que explican los fundamentos técnicos detrás de cada opción—desde la corrección de errores Reed-Solomon y la entropía en bits hasta unidades decimales frente a binarias e higiene frente al rastreo por correo—para ayudarte a decidir con criterio."
+        },
+        {
+          "heading": "Acceso multilingüe y contacto directo",
+          "body": "Pensada primero para móviles con controles táctiles amplios (44 px+), modo claro y oscuro y traducción nativa en seis idiomas incluyendo árabe RTL (ar), inglés (en), francés (fr), español (es), turco (tr) e indonesio (id), Adawati atiende sugerencias y reportes mediante la página de Contacto o en adawati.contact@gmail.com."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Política de Privacidad",
+      "seoTitle": "Política de Privacidad | Adawati",
+      "seoDescription": "Cómo trata Adawati el procesamiento local, el proxy /api/mailtm, el envío /api/contact, localStorage y futuras cookies publicitarias.",
+      "lastUpdated": "Actualizado: diciembre 2026",
+      "intro": "Proteger tu privacidad es un principio estructural de Adawati. Esta Política de Privacidad detalla con precisión qué se ejecuta dentro de tu navegador, qué pasa por nuestros puntos de acceso de servidor y cómo funcionan el almacenamiento local y los servicios de terceros.",
+      "sections": [
+        {
+          "heading": "Herramientas locales en el cliente (cero subida de archivos)",
+          "body": "El Generador QR, Compresor de Imágenes, Generador de Contraseñas, Contador de Palabras y Conversor de Unidades funcionan íntegramente en la memoria de tu navegador. Tus imágenes, textos, contraseñas generadas y conversiones nunca se suben ni almacenan en servidores de Adawati."
+        },
+        {
+          "heading": "Correo Temporal a través del proxy de servidor (/api/mailtm)",
+          "body": "A diferencia de las utilidades totalmente locales, la función de Correo Temporal enruta las peticiones desde tu navegador mediante el punto de acceso proxy de Adawati (/api/mailtm) hacia la API externa de Mail.tm (https://api.mail.tm) para obtener dominios activos, crear un buzón desechable, recibir un token de sesión y consultar mensajes entrantes. Nuestro servidor aplica límites de frecuencia por IP y cabeceras no-store, y no registra credenciales ni almacena correos en ninguna base de datos. Tu token permanece en la memoria activa del navegador mientras la pestaña siga abierta, los correos HTML se muestran dentro de un marco aislado (sandbox) y las políticas de Mail.tm rigen el buzón externo. No utilices correo temporal para cuentas bancarias, legales o sensibles."
+        },
+        {
+          "heading": "Formulario de Contacto mediante /api/contact y Google Apps Script",
+          "body": "Cuando envías el formulario de Contacto, tu navegador remite los datos introducidos—nombre completo, correo electrónico, asunto, mensaje e idioma activo de la interfaz—mediante POST /api/contact. Nuestro servidor valida longitud y formato, aplica limitación anti-abuso por IP, no guarda los envíos en una base de datos propia y reenvía la solicitud validada a través de un webhook de Google Apps Script configurado en el servidor hacia nuestra bandeja de soporte adawati.contact@gmail.com. Usamos estos datos únicamente para leer tu consulta y responderte."
+        },
+        {
+          "heading": "Almacenamiento local del navegador (localStorage)",
+          "body": "Adawati emplea localStorage exclusivamente para recordar preferencias estrictamente necesarias: el idioma elegido (adawati_lang), tu tema claro u oscuro (adawati_theme) y tu decisión en el aviso de cookies (adawati_cookie_consent). Puedes borrar estos registros en cualquier momento desde la configuración del navegador o gestionar categorías opcionales desde «Configurar cookies» en el pie de página."
+        },
+        {
+          "heading": "Analítica, publicidad y futuros socios externos",
+          "body": "Actualmente no hay scripts de analítica ni de publicidad activos en Adawati. Si en el futuro activamos Google AdSense o medición de rendimiento para sostener el servicio gratuito sin suscripciones, proveedores externos incluido Google podrían emplear cookies o identificadores sujetos a tu elección de consentimiento y a nuestra Política de Cookies. Siempre puedes revisar tus preferencias de anuncios de Google en https://adssettings.google.com/."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos de Uso",
+      "seoTitle": "Términos de Uso | Adawati",
+      "seoDescription": "Condiciones de uso permitido, exención de garantías y responsabilidad del usuario sobre los resultados en Adawati.",
+      "lastUpdated": "Actualizado: diciembre 2026",
+      "intro": "Al acceder o utilizar Adawati, aceptas estos Términos de Uso pensados para mantener nuestras utilidades gratuitas rápidas, fiables y seguras para todos los visitantes.",
+      "sections": [
+        {
+          "heading": "Acceso gratuito y uso permitido",
+          "body": "Las herramientas y guías educativas de Adawati son gratuitas para fines personales, académicos o comerciales lícitos. Aceptas no abusar de los puntos de servidor (/api/mailtm o /api/contact), no eludir los límites de frecuencia ni enviar tráfico automatizado masivo, y no usar el Correo Temporal para spam, suplantación, fraude o actividades ilícitas."
+        },
+        {
+          "heading": "Carácter auxiliar y responsabilidad de verificación",
+          "body": "Las utilidades de Adawati se ofrecen estrictamente como herramientas de apoyo «tal cual» y «según disponibilidad», sin garantías de ningún tipo. Aunque comprobamos cuidadosamente factores de conversión, muestreo criptográfico y codificadores, tú eres el único responsable de verificar resultados críticos antes de confiar en ellos: probar códigos QR antes de imprimir tiradas grandes, revisar la nitidez de imágenes comprimidas, guardar tus contraseñas en un gestor seguro o confirmar cálculos para decisiones financieras, legales, médicas o de ingeniería."
+        },
+        {
+          "heading": "Servicios de terceros y disponibilidad",
+          "body": "Ciertas funciones dependen de proveedores externos, concretamente Mail.tm para dominios y recepción de correo temporal y Google Apps Script para reenviar el formulario de contacto. Al ser servicios independientes, Adawati no garantiza la disponibilidad ininterrumpida de sus dominios ni que sitios externos acepten direcciones desechables."
+        },
+        {
+          "heading": "Propiedad intelectual, cambios y contacto",
+          "body": "El diseño de la plataforma, las guías originales y los activos de marca pertenecen a Adawati, mientras que los archivos o resultados que generes localmente (imágenes comprimidas, códigos QR, contraseñas y conteos) siguen siendo tuyos para usarlos libremente. Podemos actualizar estos términos al incorporar mejoras. Para consultas legales o de uso, escribe a adawati.contact@gmail.com."
+        }
+      ]
+    },
+    "contact": {
+      "title": "Contacto",
+      "seoTitle": "Contacto — Soporte y Sugerencias | Adawati",
+      "seoDescription": "Contacta con Adawati para reportar fallos técnicos, sugerir nuevas herramientas web, mejorar traducciones o consultar dudas.",
+      "lastUpdated": "Respuesta habitual en 2 días hábiles",
+      "intro": "Adawati ofrece un canal de contacto directo para resolver incidencias técnicas, recibir ideas de mejora o responder dudas sobre el funcionamiento de nuestras herramientas.",
+      "sections": [
+        {
+          "heading": "Identidad de la plataforma y canal oficial",
+          "body": "Adawati es una plataforma independiente de utilidades web que se ejecutan en el navegador. Puedes escribirnos mediante el formulario inferior o enviar un correo directo a adawati.contact@gmail.com."
+        },
+        {
+          "heading": "Motivos de consulta frecuentes",
+          "body": "Escríbenos para reportar un fallo técnico (indicando herramienta, navegador y dispositivo), proponer nuevas utilidades o unidades de conversión, sugerir mejoras en cualquiera de los seis idiomas o hacer consultas sobre privacidad y uso."
+        },
+        {
+          "heading": "Privacidad del contacto y tiempo de respuesta",
+          "body": "Los mensajes enviados desde el formulario se remiten a adawati.contact@gmail.com únicamente para leer y responder tu consulta, sin crear cuentas ni almacenar mensajes en una base de datos. No incluyas contraseñas ni documentos sensibles; solemos responder en 2 días hábiles."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "seoTitle": "Política de Cookies | Adawati",
+      "seoDescription": "Detalles sobre el almacenamiento esencial, futuras estadísticas y cookies publicitarias de Google AdSense y DoubleClick.",
+      "lastUpdated": "Actualizado: diciembre 2026",
+      "intro": "Adawati mantiene el almacenamiento en tu navegador al mínimo indispensable. Esta Política de Cookies explica qué claves son necesarias hoy, cómo aplicarían estadísticas o anuncios en el futuro y cómo controlar tus preferencias.",
+      "sections": [
+        {
+          "heading": "Almacenamiento estrictamente necesario (siempre activo)",
+          "body": "Adawati usa claves esenciales en localStorage para funciones básicas del sitio: recordar tu idioma (adawati_lang), mantener el modo claro u oscuro (adawati_theme) y guardar tu elección en el aviso de privacidad (adawati_cookie_consent). Estos datos no te rastrean en sitios externos."
+        },
+        {
+          "heading": "Analítica de rendimiento (opcional y actualmente inactiva)",
+          "body": "Actualmente Adawati no carga scripts externos de analítica ni seguimiento. Si en el futuro se habilitan métricas opcionales de rendimiento, servirán para medir velocidad y utilidad agregada de las herramientas, permaneciendo desactivadas salvo consentimiento expreso."
+        },
+        {
+          "heading": "Google AdSense, cookies publicitarias de Google y DoubleClick",
+          "body": "Los espacios publicitarios en Adawati están actualmente desactivados mientras preparamos el sitio. Si Google AdSense se activa en el futuro para mantener todas las herramientas gratuitas sin suscripciones, Google y sus socios publicitarios podrán utilizar cookies publicitarias de Google—incluidas cookies DoubleClick—para mostrar anuncios relevantes, limitar repeticiones, medir rendimiento y servir anuncios personalizados o no personalizados según tu consentimiento."
+        },
+        {
+          "heading": "Gestión de tus preferencias de cookies y anuncios",
+          "body": "Puedes revisar o modificar tus preferencias de Adawati en cualquier momento haciendo clic en «Configurar cookies» en el pie de página o en el botón Personalizar inferior, así como borrar datos o bloquear cookies en tu navegador. Para gestionar o desactivar la publicidad personalizada de Google directamente, visita https://adssettings.google.com/."
+        }
+      ]
+    }
+  },
+  "contactForm": {
+    "title": "Enviar mensaje",
+    "nameLabel": "Nombre completo",
+    "namePlaceholder": "Tu nombre",
+    "emailLabel": "Correo electrónico",
+    "emailPlaceholder": "nombre@ejemplo.com",
+    "subjectLabel": "Asunto",
+    "subjectPlaceholder": "Sugerencia o comentario",
+    "messageLabel": "Mensaje",
+    "messagePlaceholder": "Escribe tu mensaje...",
+    "submitButton": "Enviar mensaje",
+    "submittingButton": "Enviando mensaje...",
+    "successTitle": "Mensaje enviado",
+    "successDesc": "Gracias por contactar con Adawati. Tu mensaje se ha enviado a nuestro equipo y responderemos en un plazo habitual de 2 días hábiles.",
+    "sendAnother": "Enviar otro mensaje",
+    "errorRequired": "Completa todos los campos obligatorios.",
+    "errorEmail": "Introduce un correo electrónico válido.",
+    "errorTooShort": "Introduce al menos 2 caracteres en el nombre y asunto, y al menos 10 caracteres en el mensaje.",
+    "errorTooLong": "Uno o más campos superan la longitud máxima permitida.",
+    "errorRateLimit": "Has enviado demasiados mensajes recientemente. Espera unos minutos antes de intentarlo de nuevo.",
+    "errorUnavailable": "El envío automático del formulario aún no está configurado. Escríbenos directamente al correo indicado arriba.",
+    "errorSendFailed": "No pudimos entregar tu mensaje en este momento. Inténtalo de nuevo en breve o escríbenos por correo directo.",
+    "directEmailLabel": "Correo directo"
+  },
+  "cookiesBanner": {
+    "title": "Privacidad y Cookies",
+    "message": "Usamos almacenamiento esencial para recordar tu idioma y tema.",
+    "acceptAll": "Aceptar todo",
+    "rejectOptional": "Solo esenciales",
+    "customize": "Personalizar",
+    "savePreferences": "Guardar preferencias",
+    "modalTitle": "Preferencias de cookies",
+    "necessaryTitle": "Almacenamiento necesario",
+    "necessaryDesc": "Necesario para recordar idioma, tema y estado de consentimiento.",
+    "analyticsTitle": "Analítica",
+    "analyticsDesc": "Nos ayuda a mejorar el rendimiento de las herramientas.",
+    "adsTitle": "Publicidad",
+    "adsDesc": "Permite mantener el sitio gratuito sin suscripciones.",
+    "alwaysActive": "Siempre activo",
+    "manageLink": "Configurar cookies"
+  },
+  "footer": {
+    "description": "Herramientas web gratuitas y rápidas que funcionan en tu navegador sin registro.",
+    "toolsHeading": "Herramientas",
+    "legalHeading": "Legal",
+    "languagesHeading": "Idiomas",
+    "copyright": "Todos los derechos reservados.",
+    "privacySummary": "Privacidad primero · Ejecución local",
+    "sitemapLabel": "Mapa del sitio",
+    "adsTxtLabel": "ads.txt"
+  }
+}

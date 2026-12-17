@@ -1,0 +1,761 @@
+{
+  "meta": {
+    "brandName": "Adawati",
+    "brandTagline": "Kayıt gerektirmeyen ücretsiz tarayıcı araçları",
+    "homeTitle": "Adawati — Kayıt Olmadan Ücretsiz Tarayıcı Araçları",
+    "homeDescription": "Kayıt olmadan tarayıcıda çalışan ücretsiz araçlar: geçici e-posta, QR oluşturucu, görsel sıkıştırıcı, şifre üretici, kelime sayacı ve birim dönüştürücü.",
+    "ogSiteName": "Adawati",
+    "skipToContent": "Ana içeriğe geç",
+    "notFoundTitle": "Sayfa bulunamadı",
+    "notFoundDesc": "Aradığınız sayfa mevcut değil veya taşınmış olabilir. Tüm araçları görmek için ana sayfaya dönebilirsiniz.",
+    "notFoundBack": "Ana sayfaya dön"
+  },
+  "nav": {
+    "home": "Ana Sayfa",
+    "tools": "Araçlar",
+    "guides": "Rehberler",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "searchPlaceholder": "Araç ara...",
+    "openMenu": "Menüyü aç",
+    "closeMenu": "Menüyü kapat",
+    "languageLabel": "Dil değiştir",
+    "themeLight": "Açık temaya geç",
+    "themeDark": "Koyu temaya geç",
+    "mainNavLabel": "Ana gezinme"
+  },
+  "hero": {
+    "title": "Günlük araçlarınız doğrudan tarayıcınızda",
+    "subtitle": "Mobil ve masaüstü için tasarlanmış hızlı, ücretsiz araçlar. Hesap açma yok, abonelik yok; dosyalarınız cihazınızda yerel olarak işlenir.",
+    "searchPlaceholder": "Araç ara: e-posta, QR, görsel...",
+    "clearSearch": "Temizle",
+    "noResultsTitle": "Eşleşen araç bulunamadı",
+    "noResultsDesc": "Başka bir anahtar kelime deneyin veya tüm araçları görmek için farklı bir kategori seçin.",
+    "popularLabel": "Popüler araçlar",
+    "browseAll": "Tümünü gör"
+  },
+  "categories": {
+    "all": "Tümü",
+    "privacy": "Gizlilik ve Güvenlik",
+    "media": "Görsel ve Medya",
+    "text": "Metin ve Yazım",
+    "utilities": "Hızlı Araçlar"
+  },
+  "home": {
+    "toolsSectionTitle": "Ücretsiz Araç Kütüphanesi",
+    "toolsSectionSubtitle": "İhtiyacınız olan aracı seçin ve sade bir arayüzle hemen kullanmaya başlayın.",
+    "openTool": "Aracı aç",
+    "whyTitle": "Neden Adawati?",
+    "whySubtitle": "Mobil cihazlarda anında tepki verecek ve verilerinize saygı duyacak şekilde geliştirildi.",
+    "whyItems": [
+      {
+        "title": "Tarayıcı içi tam gizlilik",
+        "description": "Görsel sıkıştırma, şifre üretimi, kelime sayma ve birim dönüştürme sunucuya dosya yüklemeden cihazınızda çalışır."
+      },
+      {
+        "title": "Kayıt ve abonelik yok",
+        "description": "Kısa bir işlem için e-posta vermeniz veya hesap açmanız gerekmez. Aracı açın ve sonucu anında alın."
+      },
+      {
+        "title": "Önce mobil ergonomi",
+        "description": "En az 44px dokunma alanları, hem gündüz hem koyu modda yüksek kontrast ve tek elle kullanıma uygun düzen."
+      },
+      {
+        "title": "Altı dilde tam destek",
+        "description": "Arapça (RTL), İngilizce, Fransızca, İspanyolca, Türkçe ve Endonezce dillerinde eksiksiz yerelleştirme."
+      }
+    ],
+    "privacyTitle": "Yerleşik gizlilik ve güvenlik",
+    "privacySubtitle": "Her araç dış veri paylaşımını en aza indirir ve işlemlerinizi cihazınızda tutar.",
+    "privacyItems": [
+      {
+        "title": "Tarayıcı içinde yerel çalışma",
+        "description": "Görsel sıkıştırma, QR oluşturma, şifre üretimi, kelime sayımı ve birim dönüştürme dosyalarınızı sunucuya yüklemeden çalışır."
+      },
+      {
+        "title": "Web Crypto ile güvenli rastgelelik",
+        "description": "Parolalar tarayıcının yerleşik Web Crypto API'si ile yerel olarak üretilir ve ağ üzerinden iletilmez."
+      },
+      {
+        "title": "Tek kullanımlık e-posta koruması",
+        "description": "Geçici E-posta aracı gerçek adresinizi tek seferlik kayıtlardan ayırır ve istediğiniz an yeni adres oluşturur."
+      },
+      {
+        "title": "Şeffaf tercih yönetimi",
+        "description": "Dil, koyu/açık tema ve çerez onaylarınız isteğe bağlı kategoriler üzerinde tam kontrolle tarayıcınızda saklanır."
+      }
+    ],
+    "faqTitle": "Sıkça sorulan sorular",
+    "faqSubtitle": "Gizlilik, yerel işlem ve ücretsiz erişim hakkında net yanıtlar.",
+    "faqItems": [
+      {
+        "q": "Adawati araçları tamamen ücretsiz mi ve kayıt gerektirir mi?",
+        "a": "Evet. Tüm araçlar hesap açmadan, abonelik olmadan hemen kullanılabilir."
+      },
+      {
+        "q": "Görsellerim veya metinlerim bir sunucuya yükleniyor mu?",
+        "a": "Hayır. Görsel sıkıştırma, QR oluşturucu, şifre üretici, kelime sayacı ve birim dönüştürücü tarayıcınızda yerel olarak çalışır."
+      },
+      {
+        "q": "Geçici E-posta aracı nasıl çalışır?",
+        "a": "Mail.tm altyapısı üzerinden anında bir geçici gelen kutusu oluşturur ve her 10 saniyede bir yeni iletileri kontrol eder."
+      },
+      {
+        "q": "Mobil cihazlar ve koyu mod destekleniyor mu?",
+        "a": "Evet. En az 44px dokunma alanları, açık/koyu tema ve Arapça RTL dahil altı dil desteği sunar."
+      }
+    ],
+    "resultsCountLabel": "araç mevcut"
+  },
+  "ads": {
+    "label": "Reklam",
+    "placeholderTitle": "Ayrılmış Reklam Alanı",
+    "placeholderDesc": "Sayfa yüklenirken kaymayı önlemek için sabit yükseklik ayrılmıştır."
+  },
+  "toolCommon": {
+    "guideTitle": "Kapsamlı Kullanım Kılavuzu",
+    "faqTitle": "Sıkça Sorulan Sorular",
+    "relatedTitle": "Önerilen Araçlar",
+    "copy": "Kopyala",
+    "copied": "Kopyalandı",
+    "download": "İndir",
+    "reset": "Sıfırla",
+    "clear": "Temizle",
+    "backToTools": "Tüm araçlar",
+    "loadingTool": "Araç yükleniyor...",
+    "privacyNote": "Kayıt olmadan tarayıcınızda ücretsiz çalışır.",
+    "errorGeneric": "Beklenmeyen bir hata oluştu. Lütfen tekrar deneyin.",
+    "retry": "Tekrar dene",
+    "breadcrumbHome": "Ana Sayfa",
+    "breadcrumbLabel": "İçerik haritası",
+    "educationalGuidesTitle": "Bu araçla ilgili rehberler",
+    "readGuide": "Rehberi oku",
+    "minutesRead": "dk okuma"
+  },
+  "guidesPage": {
+    "seoTitle": "Tarayıcı Araçları Rehberleri | Adawati",
+    "seoDescription": "Geçici e-posta gizliliği, QR kod baskı kalitesi, yerel görsel sıkıştırma, şifre entropisi, kelime sayımı ve birim doğruluğu rehberleri.",
+    "title": "Eğitici Rehberler ve Kılavuzlar",
+    "subtitle": "Her Adawati aracının arkasındaki teknik standartları, gizlilik tercihlerini ve en iyi kullanım adımlarını açıklayan pratik yazılar.",
+    "filterAll": "Tüm rehberler",
+    "minutesRead": "dk okuma",
+    "readArticle": "Yazıyı oku",
+    "keyTakeawaysTitle": "Önemli noktalar",
+    "tocTitle": "Bu rehberde",
+    "tryToolTitle": "Hemen denemek ister misiniz?",
+    "tryToolButton": "Etkileşimli aracı aç",
+    "relatedGuidesTitle": "İlgili rehberler",
+    "relatedToolsTitle": "Önerilen araçlar",
+    "faqTitle": "Sık sorulanlar",
+    "publishedLabel": "Yayınlandı",
+    "updatedLabel": "Güncellendi",
+    "backToGuides": "Tüm rehberler",
+    "notFoundTitle": "Rehber bulunamadı",
+    "notFoundDesc": "Bu eğitici yazı seçili dilde bulunmuyor veya taşınmış olabilir."
+  },
+  "tools": {
+    "temp-mail": {
+      "name": "Geçici E-posta",
+      "shortDesc": "Doğrulama kodlarını almak ve gerçek gelen kutunuzu spamdan korumak için anında kullan-at e-posta oluşturun.",
+      "seoTitle": "Ücretsiz Geçici E-posta — Anında Gelen Kutusu | Adawati",
+      "seoDescription": "Kayıt olmadan saniyeler içinde tek kullanımlık geçici e-posta adresi alın; gelen kutunuz her 10 saniyede bir otomatik yenilenir.",
+      "guide": [
+        {
+          "heading": "Geçici e-posta nedir ve ne zaman kullanılmalıdır?",
+          "body": "Geçici e-posta, kişisel veya kurumsal ana adresinizi paylaşmadan web sitelerine hızlıca kayıt olmak, ücretsiz dosyalar indirmek, deneme sürümlerini incelemek ya da yazılım formlarını test etmek için kullanılan tek kullanımlık bir gelen kutusudur. Birçok platform önizleme veya indirme bağlantısı vermeden önce e-posta doğrulaması ister ve ardından adresinizi sürekli reklam gönderen pazarlama listelerine ekler. Adawati Geçici E-posta aracıyla sayfayı açtığınız anda parola belirlemeden veya telefon numarası paylaşmadan hazır bir gelen kutusu elde edersiniz."
+        },
+        {
+          "heading": "Anlık gelen kutusu ve 10 saniyelik otomatik yenileme",
+          "body": "Sayfa yüklendiğinde araç, Mail.tm API üzerinden aktif bir alan adı seçer, rastgele yeni bir posta kutusu oluşturur ve güvenli bir oturum anahtarı alır. Adresi Kopyala düğmesine basarak tek kullanımlık e-postayı panoya alabilir ve istediğiniz kayıt formuna yapıştırabilirsiniz. Tarayıcınız saniyede 8 istek sınırına saygı duyarak her 10 saniyede bir yeni mesajları otomatik olarak kontrol eder. Dilediğinizde manuel yenileme yapabilir, iletileri biçimli HTML veya düz metin olarak okuyabilir ve tek dokunuşla yeni bir adres üretebilirsiniz."
+        },
+        {
+          "heading": "Güvenlik ve gizlilik önerileri",
+          "body": "Geçici adresleri yalnızca testler, tek seferlik indirmeler ve düşük riskli kayıtlar için kullanın. Bankacılık, resmi kurumlar veya ileride parola sıfırlama gerektirecek kalıcı hesaplar için asla geçici e-posta kullanmayın."
+        },
+        {
+          "heading": "Geliştiriciler ve günlük kullanıcılar için pratik kullanım alanları",
+          "body": "İster bir web uygulamasındaki kayıt ve onay akışını test ediyor olun, ister e-kitap indirirken gelen kutunuzu reklam bültenlerinden korumak isteyin, tek tıkla yeni adres üretme ve otomatik 10 saniye yenileme özelliği süreci zahmetsiz hale getirir."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Geçici e-posta adresi ne kadar süre aktif kalır?",
+          "a": "Adresiniz oturumunuz boyunca aktif kalır ve kısa vadeli doğrulama iletilerini almak için tasarlanmıştır."
+        },
+        {
+          "q": "Gelen mesajları okumak için kayıt olmam gerekir mi?",
+          "a": "Hayır, aracı açtığınızda geçici hesap ve erişim oturumu arka planda otomatik olarak oluşturulur."
+        },
+        {
+          "q": "Doğrulama e-postası neden hemen görünmedi?",
+          "a": "Gönderici sunucuların teslimatı 10 ila 30 saniye sürebilir. Her 10 saniyede bir yenilenir veya Şimdi Yenile düğmesini kullanabilirsiniz."
+        },
+        {
+          "q": "Bu adresten e-posta gönderebilir miyim?",
+          "a": "Hayır, kötüye kullanımı önlemek ve gizliliği korumak için araç yalnızca gelen mesajları almak üzere çalışır."
+        }
+      ],
+      "ui": {
+        "addressLabel": "Aktif geçici e-posta adresiniz",
+        "copyAddress": "Adresi kopyala",
+        "newAddress": "Yeni adres",
+        "refreshNow": "Şimdi yenile",
+        "autoRefreshNote": "Her 10 sn otomatik yenilenir",
+        "nextRefreshIn": "Sonraki kontrol",
+        "seconds": "sn",
+        "creatingAccount": "Geçici posta kutusu oluşturuluyor...",
+        "inboxTitle": "Gelen Kutusu",
+        "inboxEmptyTitle": "Gelen kutunuz şu an boş",
+        "inboxEmptyDesc": "Yukarıdaki adresi kopyalayıp kullanın; gelen iletiler burada otomatik olarak görünecektir.",
+        "fromLabel": "Kimden",
+        "subjectLabel": "Konu",
+        "receivedLabel": "Tarih",
+        "noSubject": "(Konu yok)",
+        "selectMessagePrompt": "İçeriğini okumak için listeden bir ileti seçin.",
+        "backToInbox": "Gelen kutusuna dön",
+        "deleteAccountNotice": "İpucu: Bankacılık veya önemli kalıcı hesaplar için geçici e-posta kullanmayın.",
+        "rateLimitError": "Geçici istek sınırına ulaşıldı (8 istek/sn). Lütfen birkaç saniye bekleyip tekrar deneyin.",
+        "networkError": "Geçici e-posta servisine şu anda bağlanılamıyor. Bağlantınızı kontrol edin.",
+        "poweredBy": "Mail.tm altyapısıyla",
+        "domainLabel": "Aktif alan adı",
+        "loadingMessage": "Mesaj yükleniyor...",
+        "htmlViewLabel": "Biçimli görünüm",
+        "textViewLabel": "Düz metin",
+        "attachmentsLabel": "Ekler"
+      }
+    },
+    "qr-generator": {
+      "name": "QR Kod Oluşturucu",
+      "shortDesc": "Bağlantı, metin veya Wi-Fi bilgilerini anında PNG olarak indirilebilen yüksek kaliteli QR kodlara dönüştürün.",
+      "seoTitle": "Ücretsiz QR Kod Oluşturucu ve PNG İndirme | Adawati",
+      "seoDescription": "Tarayıcınızda bağlantılar, metinler ve Wi-Fi ağları için özel renkli QR kodları oluşturun; PNG veya SVG olarak hemen indirin.",
+      "guide": [
+        {
+          "heading": "Saniyeler içinde baskıya hazır QR kodlar oluşturun",
+          "body": "QR kodlar broşürleri, kartvizitleri, ürün etiketlerini ve restoran menülerini uzun bağlantılar yazmaya gerek kalmadan dijital içeriğe bağlar. Adawati QR Oluşturucu ile bağlantınızı, metninizi veya iletişim bilginizi yazmanız yeterlidir; taranabilir kod gerçek zamanlı olarak ekranda belirir. Ayrıca web sitesi bağlantısı, Wi-Fi ağı girişi veya e-posta adresi şablonlarını tek dokunuşla hızla doldurabilirsiniz."
+        },
+        {
+          "heading": "Boyut, kontrast ve hata düzeltme ayarları",
+          "body": "Web paylaşımları için hafif 256px veya yüksek kaliteli basılı afişler için 1024px çözünürlük seçebilirsiniz. Marka kimliğinize uygun ön plan ve arka plan renklerini ayarlarken, telefon kameralarının loş ışıkta bile kodu hızla tanıması için güçlü renk kontrastını korumanız yeterlidir. Hata düzeltme seviyesi (L %7, M %15, Q %25, H %30) basılı etiket hafifçe aşındığında veya kısmen kapandığında bile kodun okunabilir kalmasını sağlar."
+        },
+        {
+          "heading": "Takip bağlantısı yok, süresi asla dolmaz",
+          "body": "Tüm veriler doğrudan tarayıcınızda standart QR matrisine kodlanır; araya giren bir yönlendirme veya takip sunucusu olmadığı için kodlarınız süresiz çalışır ve PNG veya vektörel SVG olarak indirilebilir."
+        },
+        {
+          "heading": "Günlük yaşamda ve işletmelerde kullanım örnekleri",
+          "body": "Kafe masalarına Wi-Fi giriş QR kodu yerleştirmek, etkinlik biletlerine hızlı erişim linki eklemek, dijital portföyünüzü kartvizitlere basmak veya müşterileri doğrudan destek e-postanıza yönlendirmek için ideal bir çözümdür. Mobil cihazlarda yüksek kontrastlı çıktıyı indirmeden önce doğrudan telefon kameranızla test edebilirsiniz."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Oluşturulan QR kodların süresi dolar mı?",
+          "a": "Hayır. Veriler doğrudan QR deseni içine kodlanır ve harici bir yönlendirmeye bağlı değildir."
+        },
+        {
+          "q": "Hangi hata düzeltme seviyesini seçmeliyim?",
+          "a": "Genel kullanım için Orta (15%), dış mekan baskıları için Yüksek (30%) önerilir."
+        },
+        {
+          "q": "QR kodun renklerini değiştirebilir miyim?",
+          "a": "Evet, ancak tarayıcıların kolay okuması için kod rengini arka plandan belirgin şekilde koyu tutun."
+        },
+        {
+          "q": "PNG mi yoksa SVG mi indirmeliyim?",
+          "a": "Hızlı paylaşım ve belgeler için PNG, tasarım programları ve büyük baskılar için SVG idealdir."
+        }
+      ],
+      "ui": {
+        "inputLabel": "Metin veya URL",
+        "inputPlaceholder": "https://ornek.com veya herhangi bir metin...",
+        "sizeLabel": "Çözünürlük (px)",
+        "errorCorrectionLabel": "Hata düzeltme",
+        "ecLow": "Düşük (7%)",
+        "ecMedium": "Orta (15%)",
+        "ecQuartile": "Yüksek (25%)",
+        "ecHigh": "Maksimum (30%)",
+        "fgColorLabel": "Kod rengi",
+        "bgColorLabel": "Arka plan rengi",
+        "marginLabel": "Kenar boşluğu",
+        "previewLabel": "Canlı önizleme",
+        "downloadPng": "PNG İndir",
+        "downloadSvg": "SVG İndir",
+        "emptyWarning": "QR kod üretmek için metin veya URL girin.",
+        "presetUrl": "Web sitesi",
+        "presetWifi": "Wi-Fi",
+        "presetEmail": "E-posta",
+        "capacityError": "Girilen metin QR kod kapasitesini aşıyor",
+        "encodeError": "QR kod oluşturulamadı"
+      }
+    },
+    "image-compressor": {
+      "name": "Görsel Sıkıştırıcı",
+      "shortDesc": "JPG, PNG ve WebP dosyalarını tarayıcınızda sıkıştırın ve tasarruf oranını anında görün.",
+      "seoTitle": "Tarayıcı İçi Ücretsiz Görsel Sıkıştırıcı | Adawati",
+      "seoDescription": "JPG, PNG ve WebP görselleri sunucuya yüklemeden cihazınızda sıkıştırın; boyut farkını ve tasarruf oranını anında görerek indirin.",
+      "guide": [
+        {
+          "heading": "Görselleri neden sunucuya yüklemeden tarayıcıda sıkıştırmalısınız?",
+          "body": "Geleneksel çevrimiçi sıkıştırıcılar özel fotoğraflarınızı, faturalarınızı veya tasarım taslaklarınızı yalnızca dosya boyutunu küçültmek için uzak sunuculara yüklemenizi ister. Adawati Görsel Sıkıştırıcı ise tarayıcınızın yerel HTML5 Canvas motorunu kullanarak tüm piksel işlemini doğrudan telefonunuzda veya bilgisayarınızda gerçekleştirir; böylece dosyalarınız cihazınızdan asla dışarı çıkmaz ve internet kotanız korunur."
+        },
+        {
+          "heading": "Kalite, maksimum genişlik ve anlık tasarruf yüzdesi",
+          "body": "Bir görsel sürükleyin veya cihazınızdan seçin; orijinal boyutu, sıkıştırılmış dosya ağırlığını ve kesin tasarruf yüzdesini anında yan yana görün. Kalite kaydırıcısını %10 ile %100 arasında ayarlayın: %75 ile %85 arası değerler genellikle gözle görülür kalite kaybı olmadan dosya boyutunu yarıdan fazla azaltır. Akıllı telefon kameralarından çıkan 4000 piksellik fotoğrafları 1200px veya 1600px genişlikle sınırlayarak bloglar ve e-posta ekleri için büyük hız kazanabilirsiniz."
+        },
+        {
+          "heading": "Daha hızlı web siteleri için WebP, JPEG ve PNG çıktısı",
+          "body": "SEO performansı ve sayfa yükleme hızını artırmak için modern WebP formatına dönüştürebilir ya da eski yazılımlarla tam uyumluluk için JPEG ve PNG seçebilirsiniz. Filigransız ve günlük sınırsız olarak tek dokunuşla indirin."
+        },
+        {
+          "heading": "E-ticaret, bloglar ve mesajlaşma uygulamaları için ideal boyut",
+          "body": "Ürün görsellerini çevrimiçi mağazalara yüklemeden önce optimize etmek sayfa açılış hızını belirgin biçimde yükseltir, mobil veri kullanımını azaltır ve bulut depolama alanından tasarruf etmenizi sağlar; üstelik her görseldeki netliği anlık karşılaştırmayla kontrol edebilirsiniz."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Görsellerim herhangi bir sunucuya yükleniyor mu?",
+          "a": "Hayır. Sıkıştırma tamamen tarayıcı belleğinizde yerel olarak gerçekleşir."
+        },
+        {
+          "q": "Hangi formatlar destekleniyor?",
+          "a": "JPG, PNG ve WebP dosyalarını sıkıştırabilir; WebP, JPEG veya PNG olarak kaydedebilirsiniz."
+        },
+        {
+          "q": "PNG dosyalarında neden daha az küçülme olabiliyor?",
+          "a": "PNG kayıpsızdır; fotoğraflarda maksimum tasarruf için WebP veya JPEG çıktısını seçin."
+        },
+        {
+          "q": "Günlük dosya sınırı var mı?",
+          "a": "Hayır, filigransız ve sınırsız şekilde ücretsiz kullanabilirsiniz."
+        }
+      ],
+      "ui": {
+        "dropzoneTitle": "Görseli buraya bırakın veya seçin",
+        "dropzoneSubtitle": "Tarayıcınızda %100 yerel olarak işlenir",
+        "selectFileButton": "Görsel seç",
+        "supportedFormats": "JPG, PNG, WebP desteklenir",
+        "qualityLabel": "Kalite",
+        "maxWidthLabel": "Maks. genişlik (px)",
+        "outputFormatLabel": "Çıktı formatı",
+        "formatAuto": "Otomatik (WebP/JPEG)",
+        "formatJpeg": "JPEG",
+        "formatWebp": "WebP",
+        "formatPng": "PNG",
+        "originalLabel": "Orijinal boyut",
+        "compressedLabel": "Sıkıştırılmış",
+        "savedLabel": "Tasarruf",
+        "dimensionsLabel": "Boyutlar",
+        "compressing": "Görsel sıkıştırılıyor...",
+        "downloadCompressed": "Görseli indir",
+        "compressAnother": "Başka görsel sıkıştır",
+        "invalidFileError": "Lütfen geçerli bir görsel seçin (JPG, PNG veya WebP).",
+        "noSavingsNote": "Görsel zaten optimize edilmiş; kaliteyi düşürmeyi veya WebP seçmeyi deneyin.",
+        "privacyBadge": "%100 yerel işlem — yükleme yok"
+      }
+    },
+    "password-generator": {
+      "name": "Şifre Oluşturucu",
+      "shortDesc": "Güçlü ve rastgele parolaları yerel olarak oluşturun, güç ve entropi değerini anında görün.",
+      "seoTitle": "Güçlü Rastgele Şifre Oluşturucu | Adawati",
+      "seoDescription": "Web Crypto API ile tarayıcınızda tahmin edilemez, yüksek entropili ve özelleştirilebilir şifreleri yerel olarak anında üretin.",
+      "guide": [
+        {
+          "heading": "Hesap güvenliği için kriptografik rastgelelik neden önemlidir?",
+          "body": "Aynı parolayı birden fazla web sitesinde kullanmak veya bilindik kelimelerin sonuna doğum yılı eklemek, tek bir platformda veri sızıntısı yaşandığında tüm dijital hesaplarınızı riske atar. Her hizmet için bağımsız ve yüksek entropili bir şifre kullanmak en etkili korumadır. Adawati, sıradan matematiksel rastgelelik yerine tarayıcının güvenli Web Crypto API (crypto.getRandomValues) arayüzünü kullanarak tahmin edilemez parolalar üretir."
+        },
+        {
+          "heading": "Doğru uzunluk, entropi ve benzer karakterleri hariç tutma",
+          "body": "Güvenlik uzmanları parolada uzunluğun her şeyden önce geldiğini vurgular: e-posta, bankacılık ve bulut depolama hesapları için en az 14 ila 16 karakter seçin. Büyük harf, küçük harf, rakam ve özel sembolleri birleştirmek olası kombinasyon sayısını katlayarak bit cinsinden ölçülen entropiyi yükseltir. Şifreyi başka bir cihaza elle girmeniz gerektiğinde 0, O, l, I ve 1 gibi benzer karakterleri hariç tutma seçeneğini etkinleştirin."
+        },
+        {
+          "heading": "Sıfır kayıt, tam yerel gizlilik ve güvenli saklama",
+          "body": "Üretilen hiçbir şifre herhangi bir sunucuda saklanmaz, kaydedilmez veya ağ üzerinden iletilmez; sekmeyi kapattığınızda bellekten silinir. Parolayı tek tıkla kopyalayıp güvenilir bir parola yöneticisine kaydedin ve mümkün olan her hesapta iki adımlı doğrulamayı açın."
+        },
+        {
+          "heading": "Güçlü parola alışkanlıkları ve oturum kolaylığı",
+          "body": "Sözlük kelimeleri, telefon numaraları veya kolay tahmin edilen sıralı sayılar yerine her platform için benzersiz ve yüksek entropili bir dize kullanın. Çalışırken son ürettiğiniz parolaları geçici oturum listesinde görebilir veya tek dokunuşla temizleyebilirsiniz."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Oluşturduğum şifreler kaydediliyor mu?",
+          "a": "Hayır. İşlem çevrimdışı olarak yalnızca tarayıcı belleğinizde gerçekleşir."
+        },
+        {
+          "q": "Güvenli bir şifre kaç karakter olmalı?",
+          "a": "Karışık karakter türleriyle en az 14 ila 20 karakter önerilir."
+        },
+        {
+          "q": "Benzer karakterleri hariç tut ne işe yarar?",
+          "a": "0 ile O veya 1 ile l gibi karışabilecek karakterleri çıkarır."
+        },
+        {
+          "q": "Şifre gücü nasıl hesaplanır?",
+          "a": "Uzunluk ve karakter havuzuna göre bit cinsinden entropi değeriyle ölçülür."
+        }
+      ],
+      "ui": {
+        "generatedLabel": "Oluşturulan şifre",
+        "generateButton": "Yeni üret",
+        "lengthLabel": "Uzunluk",
+        "uppercaseLabel": "Büyük harf (A-Z)",
+        "lowercaseLabel": "Küçük harf (a-z)",
+        "numbersLabel": "Rakam (0-9)",
+        "symbolsLabel": "Sembol (!@#$%)",
+        "excludeAmbiguousLabel": "Benzer karakterleri hariç tut (0, O, l, 1)",
+        "strengthLabel": "Güç",
+        "strengthWeak": "Zayıf",
+        "strengthFair": "Orta",
+        "strengthGood": "Güçlü",
+        "strengthStrong": "Çok güçlü",
+        "entropyLabel": "Entropi",
+        "bitsUnit": "bit",
+        "noCharsetWarning": "En az bir karakter türü seçin.",
+        "recentHistoryTitle": "Oturum geçmişi"
+      }
+    },
+    "word-counter": {
+      "name": "Kelime ve Karakter Sayacı",
+      "shortDesc": "Kelime, karakter, cümle, paragraf ve tahmini okuma süresini gerçek zamanlı hesaplayın.",
+      "seoTitle": "Ücretsiz Anlık Kelime ve Karakter Sayacı | Adawati",
+      "seoDescription": "Metninizdeki kelime, boşluklu ve boşluksuz karakter, cümle, paragraf, okuma süresi ve sık kelimeleri tarayıcınızda anında ölçün.",
+      "guide": [
+        {
+          "heading": "Yazarlar, öğrenciler ve SEO uzmanları için anlık ölçüm",
+          "body": "İster sıkı karakter sınırına sahip bir SEO meta açıklaması hazırlıyor, ister belirli bir kelime hedefine ulaşması gereken bir üniversite ödevi yazıyor, ister bir video sunum metni düzenliyor olun; metin istatistiklerini anında görmek zaman kazandırır. Adawati Kelime Sayacı Türkçe özel karakterleri, Arapça metinleri ve Latin alfabelerini fazla boşluklardan etkilenmeden hatasız hesaplar."
+        },
+        {
+          "heading": "Okuma süresi, konuşma temposu ve sık kullanılan kelimeler",
+          "body": "Metni yazdığınız veya yapıştırdığınız anda tablo kartları kelime sayısı, boşluklu ve boşluksuz karakter sayısı, cümle, paragraf ve satır sayılarıyla anında güncellenir. Ayrıca dakikada ortalama 200 kelimeye göre sessiz okuma süresini ve dakikada 130 kelimeye göre sesli sunum süresini hesaplayarak konuşmacılara ve içerik üreticilerine büyük kolaylık sağlar; alt kısımdaki sık geçen kelimeler listesi ise kelime tekrarlarını fark etmenize yardımcı olur."
+        },
+        {
+          "heading": "Taslaklarınız tamamen cihazınızda kalır",
+          "body": "Tüm analiz doğrudan tarayıcı sekmenizde yerel olarak gerçekleştirilir; yapıştırdığınız veya yazdığınız hiçbir içerik harici sunuculara gönderilmez, kaydedilmez ve sayfayı temizlediğinizde anında silinir."
+        },
+        {
+          "heading": "Sosyal medya, akademik yazı ve çeviri projelerinde pratik kullanım",
+          "body": "Boşluksuz karakter sayısı, paragraf dağılımı ve cümle adedi sayesinde makalelerinizi mobil okuyucular için daha akıcı hale getirebilir, sosyal medya gönderilerini ve arama motoru meta açıklamalarını tam sınırlar içinde tutabilirsiniz. Ayrıca tek dokunuşla örnek metin ekleyerek aracı anında test edebilir ve metninizi temizleyebilirsiniz."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Türkçe karakterleri ve Arapçayı doğru sayıyor mu?",
+          "a": "Evet, Unicode uyumlu ayrıştırma ile tüm dilleri doğru hesaplar."
+        },
+        {
+          "q": "Yapıştırdığım metinler saklanıyor mu?",
+          "a": "Hayır, analiz yalnızca tarayıcı sekmenizde yerel olarak yapılır."
+        },
+        {
+          "q": "Okuma süresi nasıl hesaplanıyor?",
+          "a": "Ortalama okuma hızı dakikada 200 kelime, konuşma hızı ise 130 kelime olarak alınır."
+        },
+        {
+          "q": "SEO başlık ve açıklama uzunluğu için uygun mu?",
+          "a": "Evet, boşluklu karakter sayacıyla 60 ve 160 karakter sınırlarını kolayca kontrol edebilirsiniz."
+        }
+      ],
+      "ui": {
+        "inputLabel": "Metninizi girin veya yapıştırın",
+        "inputPlaceholder": "Analiz için yazmaya başlayın veya metin yapıştırın...",
+        "pasteSample": "Örnek metin ekle",
+        "sampleText": "Tarayıcı içinde çalışan hızlı web araçları, hesap açmadan günlük işleri tamamlamanıza yardımcı olur ve verilerinizi kendi cihazınızda tutarak gizliliğinizi korur.",
+        "wordsLabel": "Kelime",
+        "charactersLabel": "Karakter (boşluklu)",
+        "charsNoSpacesLabel": "Karakter (boşluksuz)",
+        "sentencesLabel": "Cümle",
+        "paragraphsLabel": "Paragraf",
+        "linesLabel": "Satır",
+        "readingTimeLabel": "Okuma süresi",
+        "speakingTimeLabel": "Konuşma süresi",
+        "minutesUnit": "dk",
+        "secondsUnit": "sn",
+        "topKeywordsTitle": "En sık geçen kelimeler",
+        "occurrencesLabel": "kez"
+      }
+    },
+    "unit-converter": {
+      "name": "Birim Dönüştürücü",
+      "shortDesc": "Uzunluk, ağırlık, sıcaklık, hacim, veri, hız, alan ve zaman birimlerini hassasça çevirin.",
+      "seoTitle": "Hızlı ve Kapsamlı Birim Dönüştürücü | Adawati",
+      "seoDescription": "Kilometre-mil, kilogram-libre, Celsius-Fahrenheit, GB-MB, alan ve hacim ölçü birimlerini tarayıcınızda yüksek doğrulukla çevirin.",
+      "guide": [
+        {
+          "heading": "Metrik, emperyal ve dijital birimler arasında anlık dönüşüm",
+          "body": "Öğrenciler, mühendisler, aşçılar, yazılımcılar ve gezginler günlük yaşamda farklı ölçü sistemleri arasında hızlı dönüşüme ihtiyaç duyar: yolculukta mil ve kilometre karşılaştırmak, fırın tariflerinde Fahrenheit değerini Celsius'a çevirmek veya depolama kapasitelerini megabayt, gigabayt ve terabayt arasında hesaplamak gibi. Adawati Birim Dönüştürücü sekiz temel ölçüm kategorisini telefonda başparmakla kullanıma uygun sade bir arayüzde bir araya getirir."
+        },
+        {
+          "heading": "Tek dokunuşla birim değiştirme ve hassas hesaplama",
+          "body": "Üst sekmeden kategoriyi seçin (Uzunluk, Ağırlık, Sıcaklık, Hacim, Veri, Hız, Alan veya Zaman), sayısal değeri yazın ve kaynak ile hedef birimleri belirleyin. Sonuç siz yazarken gerçek zamanlı hesaplanır; ortadaki değiştirme düğmesine dokunarak birimleri anında tersine çevirebilir ve sonucu referans ölçeğiyle birlikte tek tıkla panoya kopyalayabilirsiniz."
+        },
+        {
+          "heading": "Tarayıcınızda güvenilir uluslararası standart katsayılar",
+          "body": "Tüm hesaplamalar uluslararası SI standart sabitlerine ve kesin sıcaklık formüllerine dayanır; sayfa yüklendikten sonra ondalıklı ve negatif sıcaklık değerlerini çevrimdışı olarak hatasız dönüştürür."
+        },
+        {
+          "heading": "Günlük iş akışlarında, mühendislikte ve seyahatte zaman kazanın",
+          "body": "İster emlak ve mimarlık projelerinde metrekare, dönüm, fit kare ve hektar hesaplayın, ister denizcilik veya havacılık hızlarını knot ile kilometre/saat arasında karşılaştırın, ister sunucu depolama boyutlarını bayt, megabayt ve terabayt arasında ikili tabanda çevirin; her sonuç yüksek okunabilirlik, bilimsel doğruluk, otomatik bilimsel veya ondalık biçimlendirme ve tek tıkla kopyalama seçeneğiyle anında elinizin altında sunulur. Sayfa yüklenir yüklenmez hiçbir ek kayıt veya ağ isteği gerektirmeden hem masaüstünde hem de mobil cihazlarda akıcı biçimde çalışır."
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Hangi ölçüm kategorileri destekleniyor?",
+          "a": "Uzunluk, Ağırlık, Sıcaklık, Hacim, Veri, Hız, Alan ve Zaman olmak üzere 8 kategori bulunur."
+        },
+        {
+          "q": "Negatif sıcaklıklar hesaplanıyor mu?",
+          "a": "Evet, °C, °F ve K arasında negatif ve ondalıklı değerler desteklenir."
+        },
+        {
+          "q": "Veri birimleri 1024 tabanını mı kullanıyor?",
+          "a": "Evet, Byte, KB, MB, GB ve TB için standart 1024 ikili katsayısı kullanılır."
+        },
+        {
+          "q": "Birimleri nasıl hızlıca ters çevirebilirim?",
+          "a": "İki birim seçicinin arasındaki değiştirme düğmesine dokunmanız yeterlidir."
+        }
+      ],
+      "ui": {
+        "categoryLabel": "Kategori",
+        "valueLabel": "Değer",
+        "fromLabel": "Kaynak birim",
+        "toLabel": "Hedef birim",
+        "swapLabel": "Birimleri değiştir",
+        "resultLabel": "Sonuç",
+        "formulaLabel": "Referans ölçeği",
+        "invalidNumber": "Geçerli bir sayı girin.",
+        "categories": {
+          "length": "Uzunluk",
+          "weight": "Ağırlık",
+          "temperature": "Sıcaklık",
+          "volume": "Hacim",
+          "data": "Veri",
+          "speed": "Hız",
+          "area": "Alan",
+          "time": "Zaman"
+        },
+        "units": {
+          "m": "Metre (m)",
+          "km": "Kilometre (km)",
+          "cm": "Santimetre (cm)",
+          "mm": "Milimetre (mm)",
+          "mi": "Mil (mi)",
+          "yd": "Yarda (yd)",
+          "ft": "Fit (ft)",
+          "in": "İnç (in)",
+          "kg": "Kilogram (kg)",
+          "g": "Gram (g)",
+          "mg": "Miligram (mg)",
+          "lb": "Libre (lb)",
+          "oz": "Ons (oz)",
+          "t": "Ton (t)",
+          "c": "Celsius (°C)",
+          "f": "Fahrenheit (°F)",
+          "k": "Kelvin (K)",
+          "l": "Litre (L)",
+          "ml": "Mililitre (mL)",
+          "gal": "ABD Galonu (gal)",
+          "cup": "Bardak (cup)",
+          "m3": "Metreküp (m³)",
+          "b": "Bayt (B)",
+          "kb": "Kilobayt (KB)",
+          "mb": "Megabayt (MB)",
+          "gb": "Gigabayt (GB)",
+          "tb": "Terabayt (TB)",
+          "mps": "Metre/sn (m/s)",
+          "kph": "Km/saat (km/h)",
+          "mph": "Mil/saat (mph)",
+          "knot": "Knot (kn)",
+          "sqm": "Metrekare (m²)",
+          "sqkm": "Kilometrekare (km²)",
+          "sqft": "Fitkare (ft²)",
+          "ha": "Hektar (ha)",
+          "acre": "Akre (ac)",
+          "s": "Saniye (s)",
+          "min": "Dakika (min)",
+          "h": "Saat (h)",
+          "d": "Gün (d)",
+          "wk": "Hafta (wk)"
+        }
+      }
+    }
+  },
+  "legal": {
+    "about": {
+      "title": "Adawati Hakkında",
+      "seoTitle": "Hakkımızda — Adawati Ücretsiz Web Araçları",
+      "seoDescription": "Kayıt gerektirmeyen hızlı ve gizlilik odaklı tarayıcı araçları, özgün rehberleri ve altı dil desteğiyle Adawati'yi tanıyın.",
+      "lastUpdated": "Güncelleme: Aralık 2026",
+      "intro": "Adawati, günlük dijital işleri hesap açma zorunluluğu, abonelik ücreti veya ağır program kurulumu olmadan hızla tamamlamak için tasarlanmış bağımsız ve ücretsiz bir web araçları platformudur.",
+      "sections": [
+        {
+          "heading": "Misyonumuz ve altı ücretsiz aracımız",
+          "body": "Gerçek gelen kutunuzu korumak için Geçici E-posta kullanmak, bağlantılar veya Wi-Fi için net QR kodlar üretmek, fotoğrafları yayımlamadan önce sıkıştırmak, yüksek entropili şifreler oluşturmak, kelime ve okuma süresini ölçmek ya da bilimsel ve dijital birimleri dönüştürmek istediğinizde Adawati altı temel aracı sade bir çalışma alanında sunar."
+        },
+        {
+          "heading": "Tarayıcı içinde gizlilik öncelikli mimari",
+          "body": "Kişisel görselleri küçültmek, güçlü parola üretmek veya bir taslağı incelemek için dosyalarınızı uzak veri tabanlarına göndermeniz gerekmemelidir. Görsel Sıkıştırıcı, QR Kod Oluşturucu, Şifre Oluşturucu, Kelime Sayacı ve Birim Dönüştürücü HTML5 Canvas, Web Crypto ve yerel JavaScript ile doğrudan tarayıcınızda çalışır; sunucu istekleri yalnızca teknik gereklilik taşıyan /api/mailtm ve /api/contact noktalarıyla sınırlıdır."
+        },
+        {
+          "heading": "Özgün rehberler ve şeffaf teknik standartlar",
+          "body": "Her etkileşimli aracın yanında Adawati, Reed-Solomon QR hata düzeltme seviyelerinden Shannon entropisine, onluk ve ikili depolama farklarından e-posta takip piksellerine kadar arka plandaki teknik kavramları açıklayan özgün rehberler yayımlayarak doğru ayarları seçmenize yardımcı olur."
+        },
+        {
+          "heading": "Altı dilde erişim ve doğrudan iletişim",
+          "body": "Mobil öncelikli tasarım, rahat dokunma hedefleri (44 px+), açık/koyu tema desteği ve sağdan sola Arapça (ar) dâhil altı dilde (ar, en, fr, es, tr, id) yerelleştirme sunan Adawati'ye görüş ve hata bildirimlerinizi İletişim sayfasından veya doğrudan adawati.contact@gmail.com adresinden iletebilirsiniz."
+        }
+      ]
+    },
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "seoTitle": "Gizlilik Politikası | Adawati",
+      "seoDescription": "Adawati'de yerel işleme, /api/mailtm ara sunucusu, /api/contact form iletimi, localStorage ve gelecekteki reklam tercihleri.",
+      "lastUpdated": "Güncelleme: Aralık 2026",
+      "intro": "Gizliliğinizi korumak Adawati'nin teknik mimarisinin temelidir. Bu Gizlilik Politikası, nelerin yalnızca tarayıcınızda işlendiğini, nelerin sunucu uç noktalarımızdan geçtiğini ve yerel depolama ile üçüncü taraf hizmetlerinin nasıl çalıştığını açıkça anlatır.",
+      "sections": [
+        {
+          "heading": "İstemci tarafında çalışan yerel araçlar (dosya yükleme yok)",
+          "body": "QR Kod Oluşturucu, Görsel Sıkıştırıcı, Şifre Oluşturucu, Kelime ve Karakter Sayacı ile Birim Dönüştürücü tamamen tarayıcı belleğinizde çalışır. Görselleriniz, metin taslaklarınız, oluşturulan parolalar ve dönüşüm değerleri asla Adawati sunucularına yüklenmez veya kaydedilmez."
+        },
+        {
+          "heading": "Geçici E-posta ve /api/mailtm sunucu ara noktası",
+          "body": "Tamamen çevrimdışı çalışan araçlardan farklı olarak Geçici E-posta özelliği, etkin alan adlarını almak, tek kullanımlık adres açmak, oturum belirteci edinmek ve gelen iletileri çekmek için tarayıcınızdan gelen istekleri Adawati sunucu ara noktası (/api/mailtm) üzerinden harici Mail.tm API'sine (https://api.mail.tm) yönlendirir. Sunucumuz IP başına hız sınırı ve no-store önbellek başlıkları uygular; posta kutusu kimlik bilgilerini günlüklemez ve e-posta içeriklerini bir veri tabanında saklamaz. Oturum belirteciniz sekme açıkken yalnızca tarayıcı belleğinde kalır, gelen HTML iletiler kısıtlı korumalı çerçeve (sandbox) içinde gösterilir ve harici kutu işleyişi Mail.tm kurallarına tabidir. Geçici e-postayı bankacılık, resmî işlemler veya hassas hesaplar için kullanmayın."
+        },
+        {
+          "heading": "/api/contact ve Google Apps Script üzerinden iletişim formu",
+          "body": "İletişim formunu gönderdiğinizde tarayıcınız girdiğiniz bilgileri—ad soyad, e-posta adresi, konu, mesaj ve etkin arayüz dili—POST /api/contact isteğiyle iletir. Sunucumuz alan sınırlarını ve biçimi doğrular, kötüye kullanıma karşı IP hız sınırı uygular, gönderimleri uygulama veri tabanına kaydetmez ve doğrulanmış veriyi sunucu tarafında yapılandırılmış bir Google Apps Script webhook'u üzerinden destek kutumuz adawati.contact@gmail.com adresine iletir. Bu bilgiler yalnızca iletinizi okuyup size yanıt vermek amacıyla kullanılır."
+        },
+        {
+          "heading": "Tarayıcı yerel depolaması (localStorage) anahtarları",
+          "body": "Adawati yalnızca sitenin temel işleyişi için gereken tercihleri saklamak üzere tarayıcı localStorage alanını kullanır: seçtiğiniz dil (adawati_lang), açık/koyu tema tercihiniz (adawati_theme) ve çerez onay seçiminiz (adawati_cookie_consent). Bu kayıtları dilediğiniz zaman tarayıcı ayarlarından silebilir veya alt bilgideki «Çerez ayarları» bağlantısından isteğe bağlı kategorileri düzenleyebilirsiniz."
+        },
+        {
+          "heading": "Analitik, reklamlar ve gelecekteki üçüncü taraf iş ortakları",
+          "body": "Adawati üzerinde şu anda etkin herhangi bir reklam veya izleme analitiği betiği bulunmamaktadır. Araçları abonelik gerektirmeden ücretsiz sürdürmek amacıyla ileride Google AdSense veya performans ölçümü etkinleştirilirse, Google dâhil üçüncü taraf sağlayıcılar onay tercihlerinize ve Çerez Politikamıza bağlı olarak çerezler veya yerel tanımlayıcılar kullanabilir. Google kişiselleştirilmiş reklam tercihlerinizi istediğiniz zaman https://adssettings.google.com/ adresinden yönetebilirsiniz."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Kullanım Şartları",
+      "seoTitle": "Kullanım Şartları | Adawati",
+      "seoDescription": "Adawati ücretsiz web araçlarının uygun kullanımı, garanti reddi ve çıktı doğrulama sorumluluğu hakkında şartlar.",
+      "lastUpdated": "Güncelleme: Aralık 2026",
+      "intro": "Adawati'ye erişerek veya araçları kullanarak ücretsiz hizmetlerimizin her ziyaretçi için hızlı, güvenilir ve güvenli kalmasını amaçlayan bu Kullanım Şartlarını kabul etmiş olursunuz.",
+      "sections": [
+        {
+          "heading": "Ücretsiz erişim ve uygun kullanım",
+          "body": "Adawati tarayıcı araçları ve eğitici rehberleri yasal kişisel, eğitimsel ve ticari iş akışları için ücretsiz sunulur. Sunucu uç noktalarını (/api/mailtm veya /api/contact) kötüye kullanmamayı, hız sınırlarını aşmaya çalışmamayı, otomatik aşırı yük oluşturmamayı ve Geçici E-posta aracını spam, kimlik avı, dolandırıcılık veya yasa dışı amaçlarla kullanmamayı kabul edersiniz."
+        },
+        {
+          "heading": "Yardımcı araç niteliği ve çıktıları doğrulama sorumluluğu",
+          "body": "Adawati araçları yalnızca yardımcı verimlilik araçları olarak «olduğu gibi» ve «mevcut olduğu şekliyle» hiçbir açık veya zımni garanti verilmeksizin sunulur. Dönüşüm katsayılarını, kriptografik rastgeleliği ve kodlayıcıları özenle test etsek de kritik çıktıları kullanmadan önce doğrulamak tamamen sizin sorumluluğunuzdadır: toplu baskı öncesinde QR kodları okutmak, sıkıştırılmış görsellerin okunabilirliğini kontrol etmek, üretilen parolaları güvenli bir parola yöneticisinde saklamak ve finansal, hukuki, tıbbi veya mühendislik kararları için ölçümleri ayrıca teyit etmek."
+        },
+        {
+          "heading": "Üçüncü taraf hizmetler ve erişilebilirlik",
+          "body": "Bazı özellikler harici sağlayıcılara dayanır; özellikle geçici gelen kutusu alan adları ve iletimi için Mail.tm, iletişim formu iletimi için ise Google Apps Script kullanılır. Bu sağlayıcılar bağımsız çalıştığından Adawati üçüncü taraf alan adlarının kesintisiz erişilebilirliğini veya dış sitelerin tek kullanımlık adresleri kabul edeceğini garanti etmez."
+        },
+        {
+          "heading": "Fikri mülkiyet, güncellemeler ve iletişim",
+          "body": "Adawati arayüz tasarımı, özgün rehberler ve marka varlıkları Adawati'ye aittir; tarayıcınızda yerel olarak ürettiğiniz çıktılar (sıkıştırılmış görseller, QR matrisleri, parolalar ve metin sayımları) ise serbestçe kullanımınıza aittir. Özellikler geliştikçe bu şartları güncelleyebiliriz. Şartlarla ilgili sorularınız için adawati.contact@gmail.com adresine yazabilirsiniz."
+        }
+      ]
+    },
+    "contact": {
+      "title": "İletişim",
+      "seoTitle": "İletişim — Destek ve Geri Bildirim | Adawati",
+      "seoDescription": "Hata bildirmek, yeni tarayıcı aracı önermek, çeviri düzeltmesi paylaşmak veya gizlilik soruları sormak için Adawati ile iletişime geçin.",
+      "lastUpdated": "Genellikle 2 iş günü içinde yanıt",
+      "intro": "Adawati, teknik sorunları bildirebilmeniz, yeni araç önerileri paylaşabilmeniz veya araçlarımız hakkında soru sorabilmeniz için doğrudan bir iletişim kanalı sunar.",
+      "sections": [
+        {
+          "heading": "Platform Kimliği ve Resmi İletişim",
+          "body": "Adawati, tarayıcı tabanlı çalışan bağımsız bir web araçları platformudur. Aşağıdaki iletişim formunu kullanabilir ya da doğrudan adawati.contact@gmail.com adresine e-posta gönderebilirsiniz."
+        },
+        {
+          "heading": "Hangi Konularda Yazabilirsiniz?",
+          "body": "Teknik hata bildirimleri (araç adı, tarayıcı ve cihaz bilgisiyle), yeni araç veya birim ekleme önerileri, altı dildeki çeviri iyileştirmeleri ve gizlilik ya da iş birliği soruları için bize ulaşabilirsiniz."
+        },
+        {
+          "heading": "İletişim Gizliliği ve Yanıt Süresi",
+          "body": "Form üzerinden gönderilen mesajlar hesap oluşturma veya veritabanı kaydı olmaksızın yalnızca talebinizi inceleyip yanıtlamak amacıyla adawati.contact@gmail.com adresine iletilir. Lütfen parola veya hassas kişisel belgeler paylaşmayın; yanıt süresi genellikle 2 iş günüdür."
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Çerez Politikası",
+      "seoTitle": "Çerez Politikası | Adawati",
+      "seoDescription": "Zorunlu tarayıcı depolaması, gelecekteki performans analitiği ve Google AdSense ile DoubleClick reklam çerezleri hakkında bilgiler.",
+      "lastUpdated": "Güncelleme: Aralık 2026",
+      "intro": "Adawati tarayıcı depolamasını asgari düzeyde ve şeffaf tutar. Bu Çerez Politikası, şu anda hangi verilerin zorunlu olduğunu, ileride etkinleştirilebilecek analiz veya reklam çerezlerinin nasıl işleyeceğini ve tercihlerinizi nasıl yöneteceğinizi açıklar.",
+      "sections": [
+        {
+          "heading": "Zorunlu depolama (her zaman etkin)",
+          "body": "Adawati temel site işlevlerini sağlamak için yalnızca zorunlu localStorage anahtarlarını kullanır: seçilen dili hatırlamak (adawati_lang), açık veya koyu tema tercihini korumak (adawati_theme) ve gizlilik bildirimi kararınızı kaydetmek (adawati_cookie_consent). Bu temel kayıtlar sizi harici sitelerde izlemez."
+        },
+        {
+          "heading": "Performans analitiği (isteğe bağlı ve şu anda devre dışı)",
+          "body": "Adawati şu anda herhangi bir üçüncü taraf izleme veya analitik betiği yüklememektedir. İleride isteğe bağlı performans analitiği eklenirse, yalnızca toplam araç güvenilirliğini ve sayfa hızını ölçmek için kullanılacak ve çerez ayarlarınızdan onay vermediğiniz sürece kapalı kalacaktır."
+        },
+        {
+          "heading": "Google AdSense, Google Reklam Çerezleri ve DoubleClick",
+          "body": "Platform hazırlık aşamasındayken Adawati üzerindeki reklam alanları şu anda devre dışıdır. Tüm araçları abonelik olmadan ücretsiz sunmaya devam etmek için ileride Google AdSense etkinleştirilirse, Google ve reklam iş ortakları ilgili reklamları göstermek, gösterim sıklığını sınırlamak, reklam performansını ölçmek ve onay tercihlerinize göre kişiselleştirilmiş veya kişiselleştirilmemiş reklamlar sunmak amacıyla DoubleClick çerezleri dâhil Google Reklam Çerezlerini kullanabilir."
+        },
+        {
+          "heading": "Çerez ve reklam gizliliği tercihlerinizi yönetme",
+          "body": "Onay tercihlerinizi dilediğiniz zaman alt bilgideki «Çerez ayarları» bağlantısına veya aşağıdaki Özelleştir düğmesine tıklayarak güncelleyebilir ya da tarayıcı ayarlarınızdan çerezleri engelleyebilirsiniz. Google kişiselleştirilmiş reklamlarını doğrudan kapatmak veya ayarlamak için https://adssettings.google.com/ adresini ziyaret edebilirsiniz."
+        }
+      ]
+    }
+  },
+  "contactForm": {
+    "title": "Mesaj gönder",
+    "nameLabel": "Ad Soyad",
+    "namePlaceholder": "Adınız",
+    "emailLabel": "E-posta adresi",
+    "emailPlaceholder": "isim@ornek.com",
+    "subjectLabel": "Konu",
+    "subjectPlaceholder": "Araç önerisi veya geri bildirim",
+    "messageLabel": "Mesaj",
+    "messagePlaceholder": "Mesajınızı buraya yazın...",
+    "submitButton": "Mesajı gönder",
+    "submittingButton": "Mesaj gönderiliyor...",
+    "successTitle": "Mesaj gönderildi",
+    "successDesc": "Adawati ile iletişime geçtiğiniz için teşekkürler. Mesajınız ekibimize iletildi; genellikle 2 iş günü içinde yanıt veriyoruz.",
+    "sendAnother": "Yeni mesaj gönder",
+    "errorRequired": "Lütfen tüm zorunlu alanları doldurun.",
+    "errorEmail": "Geçerli bir e-posta adresi girin.",
+    "errorTooShort": "Lütfen ad ve konu için en az 2 karakter, mesaj için en az 10 karakter girin.",
+    "errorTooLong": "Bir veya daha fazla alan izin verilen maksimum uzunluğu aşıyor.",
+    "errorRateLimit": "Kısa süre içinde çok fazla mesaj gönderildi. Lütfen tekrar denemeden önce birkaç dakika bekleyin.",
+    "errorUnavailable": "Otomatik form gönderimi henüz yapılandırılmadı. Lütfen yukarıdaki doğrudan e-posta adresimiz üzerinden bize yazın.",
+    "errorSendFailed": "Mesajınız şu anda iletilemedi. Lütfen kısa bir süre sonra tekrar deneyin veya doğrudan e-posta gönderin.",
+    "directEmailLabel": "Doğrudan e-posta"
+  },
+  "cookiesBanner": {
+    "title": "Gizlilik ve Çerez Tercihleri",
+    "message": "Dil ve tema seçiminizi hatırlamak için temel depolama kullanıyoruz.",
+    "acceptAll": "Tümünü kabul et",
+    "rejectOptional": "Yalnızca zorunlu",
+    "customize": "Özelleştir",
+    "savePreferences": "Tercihleri kaydet",
+    "modalTitle": "Çerez Tercihlerini Yönet",
+    "necessaryTitle": "Zorunlu Depolama",
+    "necessaryDesc": "Seçilen dil, tema ve gizlilik onayınızı hatırlamak için gereklidir.",
+    "analyticsTitle": "Performans Analitiği",
+    "analyticsDesc": "Hangi araçların daha faydalı olduğunu anlamamıza yardımcı olur.",
+    "adsTitle": "Reklam Desteği",
+    "adsDesc": "Tüm araçların aboneliksiz ve ücretsiz kalmasını destekler.",
+    "alwaysActive": "Her zaman aktif",
+    "manageLink": "Çerez ayarları"
+  },
+  "footer": {
+    "description": "Kayıt olmadan ve dosyalarınızı yüklemeden doğrudan tarayıcınızda çalışan ücretsiz araçlar.",
+    "toolsHeading": "Araçlar",
+    "legalHeading": "Yasal",
+    "languagesHeading": "Diller",
+    "copyright": "Tüm hakları saklıdır.",
+    "privacySummary": "Önce gizlilik · Tarayıcıda yerel çalışır",
+    "sitemapLabel": "Site haritası",
+    "adsTxtLabel": "ads.txt"
+  }
+}
